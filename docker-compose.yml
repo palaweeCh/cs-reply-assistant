@@ -1,0 +1,60 @@
+# Production-like stack: Postgres + pgvector, the API, and Caddy serving the web.
+# Usage: see docs/DEPLOY.md
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg17
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: cs
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d cs"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  server:
+    build:
+      context: .
+      dockerfile: deploy/server.Dockerfile
+    environment:
+      DATABASE_URL: postgres://postgres:${POSTGRES_PASSWORD}@db:5432/cs
+      TRUST_PROXY: "1"
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?set ADMIN_TOKEN in .env}
+      IP_HASH_SALT: ${IP_HASH_SALT:?set IP_HASH_SALT in .env}
+      EMBEDDER: ${EMBEDDER:-bge-m3}
+      SEARCH_MODE: ${SEARCH_MODE:-hybrid}
+      ASK_LIMIT_PER_VISITOR_PER_DAY: ${ASK_LIMIT_PER_VISITOR_PER_DAY:-20}
+      ASK_LIMIT_SITE_PER_DAY: ${ASK_LIMIT_SITE_PER_DAY:-100}
+      ASK_CACHED_LIMIT_PER_VISITOR_PER_DAY: ${ASK_CACHED_LIMIT_PER_VISITOR_PER_DAY:-100}
+      MONTHLY_BUDGET_USD: ${MONTHLY_BUDGET_USD:-10}
+      BURST_LIMIT_PER_MINUTE: ${BURST_LIMIT_PER_MINUTE:-60}
+      ASK_BURST_LIMIT_PER_MINUTE: ${ASK_BURST_LIMIT_PER_MINUTE:-10}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: deploy/web.Dockerfile
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-localhost}
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - server
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:

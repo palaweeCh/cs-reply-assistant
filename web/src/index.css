@@ -1,0 +1,236 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Light values first, dark values under prefers-color-scheme.
+ * Neutrals and the blue accent come from the dataviz reference palette so charts and UI share one system.
+ */
+:root {
+  color-scheme: light;
+  --bg: #f6f6f3;
+  --surface: #ffffff;
+  --surface-2: #f1f0ec;
+  --ink: #161614;
+  --ink-2: #52514e;
+  --ink-3: #6b6a65;
+  --line: #e4e3dd;
+  --line-strong: #cfcdc5;
+  --field: #8e8c85;
+
+  --accent: #256abf;
+  --accent-hover: #1c5cab;
+  --accent-ink: #1c5cab;
+  --accent-soft: #e8f1fc;
+  --on-accent: #ffffff;
+
+  --good: #0ca30c;
+  --good-ink: #006300;
+  --good-soft: #e7f5e7;
+  --warn: #fab219;
+  --warn-ink: #7a4f00;
+  --warn-soft: #fdf4dc;
+  --bad: #d03b3b;
+  --bad-ink: #b42323;
+  --bad-soft: #fbeaea;
+
+  --mark: #fde68a;
+  --mark-ink: #0b0b0b;
+
+  /* chart roles */
+  --viz-accent: #2a78d6;
+  --viz-muted: #c3c2b7;
+  --viz-track: #cde2fb;
+  --viz-grid: #e1e0d9;
+  --viz-axis: #c3c2b7;
+
+  --shadow-card: 0 1px 2px rgb(11 11 11 / 0.04), 0 1px 1px rgb(11 11 11 / 0.02);
+  --shadow-pop: 0 12px 32px rgb(11 11 11 / 0.12), 0 2px 6px rgb(11 11 11 / 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #111110;
+    --surface: #1a1a19;
+    --surface-2: #242422;
+    --ink: #f0efec;
+    --ink-2: #c3c2b7;
+    --ink-3: #9a9890;
+    --line: #2e2e2b;
+    --line-strong: #44443f;
+    --field: #74726c;
+
+    --accent: #256abf;
+    --accent-hover: #2a78d6;
+    --accent-ink: #86b6ef;
+    --accent-soft: #1d2d42;
+    --on-accent: #ffffff;
+
+    --good: #0ca30c;
+    --good-ink: #4cc44c;
+    --good-soft: #15291a;
+    --warn: #fab219;
+    --warn-ink: #fab219;
+    --warn-soft: #2e2614;
+    --bad: #d03b3b;
+    --bad-ink: #ef7c7c;
+    --bad-soft: #33191a;
+
+    --mark: #5c4a12;
+    --mark-ink: #f0efec;
+
+    --viz-accent: #3987e5;
+    --viz-muted: #4a4a46;
+    --viz-track: #184f95;
+    --viz-grid: #2c2c2a;
+    --viz-axis: #383835;
+
+    --shadow-card: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-pop: 0 12px 32px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.4);
+  }
+}
+
+@theme {
+  --font-sans: "IBM Plex Sans Thai", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-subtle: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-field: var(--field);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-good: var(--good);
+  --color-good-ink: var(--good-ink);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-ink: var(--warn-ink);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-ink: var(--bad-ink);
+  --color-bad-soft: var(--bad-soft);
+  --color-mark: var(--mark);
+  --color-mark-ink: var(--mark-ink);
+  --color-viz-accent: var(--viz-accent);
+  --color-viz-muted: var(--viz-muted);
+  --color-viz-track: var(--viz-track);
+  --color-viz-grid: var(--viz-grid);
+  --color-viz-axis: var(--viz-axis);
+  --shadow-card: var(--shadow-card);
+  --shadow-pop: var(--shadow-pop);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-ink);
+    outline-offset: 2px;
+  }
+
+  mark {
+    background: var(--mark);
+    color: var(--mark-ink);
+    border-radius: 3px;
+    padding: 0 2px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--accent) 25%, transparent);
+  }
+
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow-card);
+  }
+
+  .field {
+    width: 100%;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--field);
+    border-radius: 10px;
+    padding: 0.5rem 0.75rem;
+    line-height: 1.6;
+  }
+
+  .field:focus-visible {
+    outline: 2px solid var(--accent-ink);
+    outline-offset: 0;
+    border-color: var(--accent-ink);
+  }
+
+  .field::placeholder {
+    color: var(--ink-3);
+  }
+
+  .skeleton {
+    background: linear-gradient(90deg, var(--surface-2) 25%, var(--line) 50%, var(--surface-2) 75%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.4s ease-in-out infinite;
+    border-radius: 8px;
+  }
+
+  .prose-thai p + p {
+    margin-top: 0.75rem;
+  }
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

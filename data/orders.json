@@ -1,0 +1,1686 @@
+[
+  {
+    "id": "BT2610-0187",
+    "channel": "website",
+    "status": "awaiting_payment",
+    "ordered_at": "2026-10-28T10:15:00+07:00",
+    "items": [
+      {
+        "product_id": "p-024",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 1590
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "ปทุมธานี",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": null
+    },
+    "payment": {
+      "method": "bank_transfer",
+      "status": "unpaid",
+      "paid_at": null,
+      "pay_by": "2026-10-29T10:15:00+07:00",
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-28T10:15:00+07:00",
+        "event": "สร้างคำสั่งซื้อ รอโอนเงินเข้าบัญชีธนาคารรวมใจ"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0184",
+    "channel": "line",
+    "status": "awaiting_payment",
+    "ordered_at": "2026-10-28T09:02:00+07:00",
+    "items": [
+      {
+        "product_id": "p-059",
+        "variant": "3 กก.",
+        "qty": 1,
+        "unit_price": 850
+      },
+      {
+        "product_id": "p-061",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 199
+      }
+    ],
+    "discounts": [
+      {
+        "label": "คูปอง PETLOVE50",
+        "amount": 50
+      }
+    ],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "สมุทรปราการ",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": null
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "unpaid",
+      "paid_at": null,
+      "pay_by": "2026-10-29T09:02:00+07:00",
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-28T09:02:00+07:00",
+        "event": "สร้างคำสั่งซื้อ รอชำระผ่านพร้อมเพย์"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0179",
+    "channel": "website",
+    "status": "paid",
+    "ordered_at": "2026-10-28T08:40:00+07:00",
+    "items": [
+      {
+        "product_id": "p-029",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 3990
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "กรุงเทพมหานคร",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-30"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-28T08:41:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-28T08:40:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-28T08:41:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว รอแพ็กสินค้า"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0181",
+    "channel": "website",
+    "status": "paid",
+    "ordered_at": "2026-10-28T07:50:00+07:00",
+    "items": [
+      {
+        "product_id": "p-087",
+        "variant": "สีเทา ไซซ์ M–2XL",
+        "qty": 1,
+        "unit_price": 990
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "ขอนแก่น",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": null
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-28T07:51:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-28T07:50:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-28T07:51:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว รอสินค้าพรีออเดอร์"
+      }
+    ],
+    "notes": [
+      "เสื้อฮู้ดผ้าฟลีซเป็นสินค้าพรีออเดอร์ คาดว่าจะส่งภายในวันที่ 15 พ.ย. 2026"
+    ]
+  },
+  {
+    "id": "BT2610-0171",
+    "channel": "marketplace",
+    "status": "shipped",
+    "ordered_at": "2026-10-27T21:00:00+07:00",
+    "items": [
+      {
+        "product_id": "p-092",
+        "variant": "สีครีม",
+        "qty": 1,
+        "unit_price": 390
+      },
+      {
+        "product_id": "p-066",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 99
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "สุพรรณบุรี",
+      "tracking_no": "SW204850318TH",
+      "shipped_at": "2026-10-28T10:00:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-31"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-27T21:02:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-27T21:00:00+07:00",
+        "event": "สร้างคำสั่งซื้อบนมะปรางมาร์เก็ต"
+      },
+      {
+        "at": "2026-10-27T21:02:00+07:00",
+        "event": "ชำระเงินแล้ว"
+      },
+      {
+        "at": "2026-10-28T10:00:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      }
+    ],
+    "notes": [
+      "เลขคำสั่งซื้อบนมะปรางมาร์เก็ต MPR7T4HN2QC"
+    ]
+  },
+  {
+    "id": "BT2610-0170",
+    "channel": "website",
+    "status": "packing",
+    "ordered_at": "2026-10-27T19:30:00+07:00",
+    "items": [
+      {
+        "product_id": "p-045",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 690
+      }
+    ],
+    "discounts": [
+      {
+        "label": "คูปอง WELCOME100",
+        "amount": 100
+      }
+    ],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "ราชบุรี",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-31"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-27T19:33:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-27T19:30:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-27T19:33:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-28T09:40:00+07:00",
+        "event": "กำลังแพ็กสินค้า"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0176",
+    "channel": "line",
+    "status": "packing",
+    "ordered_at": "2026-10-27T18:20:00+07:00",
+    "items": [
+      {
+        "product_id": "p-002",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 690
+      },
+      {
+        "product_id": "p-044",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 89
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "นครราชสีมา",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": "2026-11-02"
+    },
+    "payment": {
+      "method": "cod",
+      "status": "unpaid",
+      "paid_at": null,
+      "pay_by": null,
+      "fee": 30,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-27T18:20:00+07:00",
+        "event": "สร้างคำสั่งซื้อแบบเก็บเงินปลายทาง"
+      },
+      {
+        "at": "2026-10-28T09:30:00+07:00",
+        "event": "กำลังแพ็กสินค้า"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0174",
+    "channel": "line",
+    "status": "shipped",
+    "ordered_at": "2026-10-27T10:05:00+07:00",
+    "items": [
+      {
+        "product_id": "p-090",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 250
+      },
+      {
+        "product_id": "p-086",
+        "variant": "สีดำ",
+        "qty": 1,
+        "unit_price": 290
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ด่วนจี๋",
+      "service": "ส่งด่วนวันถัดไป",
+      "fee": 90,
+      "surcharge": 0,
+      "province": "นนทบุรี",
+      "tracking_no": "DJ58217309",
+      "shipped_at": "2026-10-27T16:30:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-28"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-27T10:07:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-27T10:05:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-27T10:07:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-27T16:30:00+07:00",
+        "event": "ส่งมอบให้ด่วนจี๋แล้ว"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0166",
+    "channel": "website",
+    "status": "shipped",
+    "ordered_at": "2026-10-27T10:00:00+07:00",
+    "items": [
+      {
+        "product_id": "p-079",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 1490
+      },
+      {
+        "product_id": "p-070",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 390
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "ภูเก็ต",
+      "tracking_no": "SW204835561TH",
+      "shipped_at": "2026-10-27T15:00:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-31"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-27T10:01:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-27T10:00:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-27T10:01:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว"
+      },
+      {
+        "at": "2026-10-27T15:00:00+07:00",
+        "event": "ส่งหัวชาร์จ USB-C PD 20W ให้ส่งไวเอ็กซ์เพรสแล้ว"
+      }
+    ],
+    "notes": [
+      "อะแดปเตอร์ USB-C Hub 7-in-1 เป็นสินค้าพรีออเดอร์ คาดว่าจะส่งภายในวันที่ 20 พ.ย. 2026 แยกเป็นพัสดุอีกกล่องพร้อมเลขพัสดุใหม่",
+      "คำสั่งซื้อนี้เลือกแยกส่ง จึงมีค่าส่งพัสดุกล่องที่ 2 อีก 45 บาท"
+    ]
+  },
+  {
+    "id": "BT2610-0142",
+    "channel": "website",
+    "status": "shipped",
+    "ordered_at": "2026-10-26T14:32:00+07:00",
+    "items": [
+      {
+        "product_id": "p-001",
+        "variant": "28 ซม.",
+        "qty": 1,
+        "unit_price": 690
+      },
+      {
+        "product_id": "p-004",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 350
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "เชียงใหม่",
+      "tracking_no": "SW204817395TH",
+      "shipped_at": "2026-10-27T10:05:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-31"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-26T14:40:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-26T14:32:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-26T14:40:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-27T10:05:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0145",
+    "channel": "line",
+    "status": "cancelled",
+    "ordered_at": "2026-10-26T13:20:00+07:00",
+    "items": [
+      {
+        "product_id": "p-028",
+        "variant": "สีครีม",
+        "qty": 1,
+        "unit_price": 1190
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "พระนครศรีอยุธยา",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": null
+    },
+    "payment": {
+      "method": "card",
+      "status": "refunded",
+      "paid_at": "2026-10-26T13:21:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": {
+        "amount": 1190,
+        "at": "2026-10-27T11:00:00+07:00",
+        "reason": "ลูกค้าขอยกเลิกก่อนแพ็กสินค้า"
+      }
+    },
+    "timeline": [
+      {
+        "at": "2026-10-26T13:20:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-26T13:21:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว"
+      },
+      {
+        "at": "2026-10-26T13:50:00+07:00",
+        "event": "ลูกค้าขอยกเลิกคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-26T14:05:00+07:00",
+        "event": "ยกเลิกคำสั่งซื้อแล้ว"
+      },
+      {
+        "at": "2026-10-27T11:00:00+07:00",
+        "event": "ทำรายการคืนเงิน 1,190 บาทเข้าบัตรใบเดิมแล้ว"
+      }
+    ],
+    "notes": [
+      "เงินคืนเข้าบัตรใบเดิมภายใน 7–14 วันทำการตามรอบของผู้ออกบัตร"
+    ]
+  },
+  {
+    "id": "BT2610-0149",
+    "channel": "line",
+    "status": "shipped",
+    "ordered_at": "2026-10-26T12:10:00+07:00",
+    "items": [
+      {
+        "product_id": "p-041",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 260
+      },
+      {
+        "product_id": "p-042",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 260
+      }
+    ],
+    "discounts": [
+      {
+        "label": "คูปอง SHIPFREE (ส่งฟรี)",
+        "amount": 45
+      }
+    ],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "ลพบุรี",
+      "tracking_no": "SW204809936TH",
+      "shipped_at": "2026-10-26T16:00:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-29"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-26T12:11:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-26T12:10:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-26T12:11:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว"
+      },
+      {
+        "at": "2026-10-26T16:00:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0158",
+    "channel": "website",
+    "status": "shipped",
+    "ordered_at": "2026-10-26T09:30:00+07:00",
+    "items": [
+      {
+        "product_id": "p-033",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 790
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "สงขลา",
+      "tracking_no": "SW204801552TH",
+      "shipped_at": "2026-10-26T15:10:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-30"
+    },
+    "payment": {
+      "method": "cod",
+      "status": "unpaid",
+      "paid_at": null,
+      "pay_by": null,
+      "fee": 30,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-26T09:30:00+07:00",
+        "event": "สร้างคำสั่งซื้อแบบเก็บเงินปลายทาง"
+      },
+      {
+        "at": "2026-10-26T15:10:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0124",
+    "channel": "website",
+    "status": "delivered",
+    "ordered_at": "2026-10-26T09:15:00+07:00",
+    "items": [
+      {
+        "product_id": "p-075",
+        "variant": "สีดำ",
+        "qty": 1,
+        "unit_price": 1290
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ม้าเร็วเดลิเวอรี่",
+      "service": "ส่งด่วนภายในวัน",
+      "fee": 150,
+      "surcharge": 0,
+      "province": "กรุงเทพมหานคร",
+      "tracking_no": "MR-604217",
+      "shipped_at": "2026-10-26T11:30:00+07:00",
+      "delivered_at": "2026-10-26T16:40:00+07:00",
+      "estimated_delivery": "2026-10-26"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-26T09:16:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-26T09:15:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-26T09:16:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว"
+      },
+      {
+        "at": "2026-10-26T11:30:00+07:00",
+        "event": "ม้าเร็วเดลิเวอรี่รับพัสดุแล้ว"
+      },
+      {
+        "at": "2026-10-26T16:40:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0137",
+    "channel": "website",
+    "status": "delivery_failed",
+    "ordered_at": "2026-10-25T21:10:00+07:00",
+    "items": [
+      {
+        "product_id": "p-013",
+        "variant": "5 ฟุต",
+        "qty": 1,
+        "unit_price": 1290
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ด่วนจี๋",
+      "service": "ส่งด่วนวันถัดไป",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "กรุงเทพมหานคร",
+      "tracking_no": "DJ58204716",
+      "shipped_at": "2026-10-26T10:30:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-27"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-25T21:12:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-25T21:10:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-25T21:12:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-26T10:30:00+07:00",
+        "event": "ส่งมอบให้ด่วนจี๋แล้ว"
+      },
+      {
+        "at": "2026-10-27T14:20:00+07:00",
+        "event": "นำจ่ายไม่สำเร็จ: ที่อยู่ไม่ครบ ไม่พบเลขห้อง"
+      }
+    ],
+    "notes": [
+      "ขนส่งแจ้งว่าที่อยู่จัดส่งไม่ครบ ไม่พบเลขห้อง จึงนำจ่ายไม่สำเร็จ",
+      "ถ้าแจ้งที่อยู่ที่ถูกต้องก่อนพัสดุตีกลับ ขนส่งจะนำส่งต่อโดยไม่มีค่าใช้จ่าย"
+    ]
+  },
+  {
+    "id": "BT2610-0131",
+    "channel": "marketplace",
+    "status": "delivered",
+    "ordered_at": "2026-10-25T20:05:00+07:00",
+    "items": [
+      {
+        "product_id": "p-073",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 590
+      },
+      {
+        "product_id": "p-072",
+        "variant": "ยาว 1 เมตร",
+        "qty": 1,
+        "unit_price": 190
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "ชลบุรี",
+      "tracking_no": "SW204790264TH",
+      "shipped_at": "2026-10-26T11:00:00+07:00",
+      "delivered_at": "2026-10-28T10:40:00+07:00",
+      "estimated_delivery": "2026-10-29"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-25T20:06:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-25T20:05:00+07:00",
+        "event": "สร้างคำสั่งซื้อบนมะปรางมาร์เก็ต"
+      },
+      {
+        "at": "2026-10-25T20:06:00+07:00",
+        "event": "ชำระเงินแล้ว"
+      },
+      {
+        "at": "2026-10-26T11:00:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-28T10:40:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      }
+    ],
+    "notes": [
+      "เลขคำสั่งซื้อบนมะปรางมาร์เก็ต MPR8K2Q7ZT"
+    ]
+  },
+  {
+    "id": "BT2610-0128",
+    "channel": "line",
+    "status": "shipped",
+    "ordered_at": "2026-10-25T16:40:00+07:00",
+    "items": [
+      {
+        "product_id": "p-016",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 1690
+      },
+      {
+        "product_id": "p-018",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 450
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 100,
+      "surcharge": 0,
+      "province": "อุดรธานี",
+      "tracking_no": "SW204780113TH",
+      "shipped_at": "2026-10-26T11:15:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-11-02"
+    },
+    "payment": {
+      "method": "bank_transfer",
+      "status": "paid",
+      "paid_at": "2026-10-25T17:05:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-25T16:40:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-25T17:05:00+07:00",
+        "event": "ยืนยันการโอนเงินแล้ว"
+      },
+      {
+        "at": "2026-10-26T11:15:00+07:00",
+        "event": "ส่งเทียนหอมให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-26T11:20:00+07:00",
+        "event": "ส่งชั้นวางของเหล็กแยกอีกกล่องแล้ว"
+      }
+    ],
+    "notes": [
+      "คำสั่งซื้อนี้ส่งเป็น 2 กล่อง ชั้นวางของเหล็กส่งแยก เลขพัสดุ SW204780127TH",
+      "ชั้นวางของเหล็ก 4 ชั้น เป็นสินค้าชิ้นใหญ่ มีค่าส่งเพิ่ม 100 บาท"
+    ]
+  },
+  {
+    "id": "BT2610-0121",
+    "channel": "line",
+    "status": "shipped",
+    "ordered_at": "2026-10-25T09:00:00+07:00",
+    "items": [
+      {
+        "product_id": "p-094",
+        "variant": "สีเทา",
+        "qty": 1,
+        "unit_price": 2490
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 100,
+      "surcharge": 50,
+      "province": "สุราษฎร์ธานี",
+      "tracking_no": "SW204772940TH",
+      "shipped_at": "2026-10-26T10:40:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-11-05"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-25T09:01:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-25T09:00:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-25T09:01:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-26T10:40:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      }
+    ],
+    "notes": [
+      "ปลายทางอยู่บนเกาะสมุยซึ่งเป็นพื้นที่ห่างไกล จึงมีค่าส่งพื้นที่ห่างไกล 50 บาท",
+      "กระเป๋าเดินทาง 24 นิ้ว เป็นสินค้าชิ้นใหญ่ มีค่าส่งเพิ่ม 100 บาท"
+    ]
+  },
+  {
+    "id": "BT2610-0118",
+    "channel": "line",
+    "status": "delivered",
+    "ordered_at": "2026-10-24T10:12:00+07:00",
+    "items": [
+      {
+        "product_id": "p-036",
+        "variant": null,
+        "qty": 2,
+        "unit_price": 490
+      },
+      {
+        "product_id": "p-035",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 290
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "ขอนแก่น",
+      "tracking_no": "SW204733018TH",
+      "shipped_at": "2026-10-24T15:30:00+07:00",
+      "delivered_at": "2026-10-26T13:20:00+07:00",
+      "estimated_delivery": "2026-10-29"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-24T10:13:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-24T10:12:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-24T10:13:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว"
+      },
+      {
+        "at": "2026-10-24T15:30:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-26T13:20:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0115",
+    "channel": "website",
+    "status": "delivered",
+    "ordered_at": "2026-10-24T09:40:00+07:00",
+    "items": [
+      {
+        "product_id": "p-088",
+        "variant": "สีครีม ไซซ์ S–L",
+        "qty": 1,
+        "unit_price": 490
+      },
+      {
+        "product_id": "p-085",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 199
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "นครศรีธรรมราช",
+      "tracking_no": "SW204736650TH",
+      "shipped_at": "2026-10-24T14:30:00+07:00",
+      "delivered_at": "2026-10-27T11:10:00+07:00",
+      "estimated_delivery": "2026-10-29"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-24T09:41:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-24T09:40:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-24T09:41:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว"
+      },
+      {
+        "at": "2026-10-24T14:30:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-27T11:10:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      }
+    ],
+    "notes": [
+      "เดรสลินินแขนกุดในคำสั่งซื้อนี้เป็นสินค้า Final Sale"
+    ]
+  },
+  {
+    "id": "BT2610-0111",
+    "channel": "marketplace",
+    "status": "delivery_failed",
+    "ordered_at": "2026-10-22T18:30:00+07:00",
+    "items": [
+      {
+        "product_id": "p-068",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 890
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "สระบุรี",
+      "tracking_no": "SW204702259TH",
+      "shipped_at": "2026-10-24T10:00:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-28"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-22T18:31:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-22T18:30:00+07:00",
+        "event": "สร้างคำสั่งซื้อบนมะปรางมาร์เก็ต"
+      },
+      {
+        "at": "2026-10-22T18:31:00+07:00",
+        "event": "ชำระเงินแล้ว"
+      },
+      {
+        "at": "2026-10-24T10:00:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-26T13:15:00+07:00",
+        "event": "นำจ่ายไม่สำเร็จ: ไม่มีผู้รับที่ปลายทาง"
+      },
+      {
+        "at": "2026-10-27T14:40:00+07:00",
+        "event": "นำจ่ายไม่สำเร็จครั้งที่ 2: ไม่มีผู้รับที่ปลายทาง"
+      }
+    ],
+    "notes": [
+      "เลขคำสั่งซื้อบนมะปรางมาร์เก็ต MPR2B8YC6VE",
+      "ขนส่งนำจ่ายไม่สำเร็จ 2 ครั้งเพราะไม่มีผู้รับที่ปลายทาง",
+      "พัสดุรอรับที่สาขาของส่งไวเอ็กซ์เพรสได้ถึงวันที่ 30 ต.ค. 2026 ถ้าไม่มีผู้รับ พัสดุจะถูกส่งกลับมาที่ร้าน"
+    ]
+  },
+  {
+    "id": "BT2610-0103",
+    "channel": "marketplace",
+    "status": "delivered",
+    "ordered_at": "2026-10-22T13:40:00+07:00",
+    "items": [
+      {
+        "product_id": "p-085",
+        "variant": null,
+        "qty": 2,
+        "unit_price": 199
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "ลำปาง",
+      "tracking_no": "SW204688127TH",
+      "shipped_at": "2026-10-24T10:20:00+07:00",
+      "delivered_at": "2026-10-26T15:05:00+07:00",
+      "estimated_delivery": "2026-10-29"
+    },
+    "payment": {
+      "method": "card",
+      "status": "paid",
+      "paid_at": "2026-10-22T13:41:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-22T13:40:00+07:00",
+        "event": "สร้างคำสั่งซื้อบนมะปรางมาร์เก็ต"
+      },
+      {
+        "at": "2026-10-22T13:41:00+07:00",
+        "event": "ชำระเงินแล้ว"
+      },
+      {
+        "at": "2026-10-24T10:20:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-26T15:05:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      }
+    ],
+    "notes": [
+      "เลขคำสั่งซื้อบนมะปรางมาร์เก็ต MPR3W9DX4LA"
+    ]
+  },
+  {
+    "id": "BT2610-0098",
+    "channel": "website",
+    "status": "cancelled",
+    "ordered_at": "2026-10-20T15:00:00+07:00",
+    "items": [
+      {
+        "product_id": "p-026",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 690
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "เชียงราย",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": null
+    },
+    "payment": {
+      "method": "bank_transfer",
+      "status": "unpaid",
+      "paid_at": null,
+      "pay_by": "2026-10-21T15:00:00+07:00",
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-20T15:00:00+07:00",
+        "event": "สร้างคำสั่งซื้อ รอโอนเงิน"
+      },
+      {
+        "at": "2026-10-21T15:00:00+07:00",
+        "event": "ยกเลิกอัตโนมัติ: ไม่ได้ชำระเงินภายใน 24 ชั่วโมง"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0092",
+    "channel": "line",
+    "status": "returned_to_sender",
+    "ordered_at": "2026-10-19T11:00:00+07:00",
+    "items": [
+      {
+        "product_id": "p-031",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 2990
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "นครปฐม",
+      "tracking_no": "SW204590036TH",
+      "shipped_at": "2026-10-19T16:00:00+07:00",
+      "delivered_at": null,
+      "estimated_delivery": "2026-10-21"
+    },
+    "payment": {
+      "method": "cod",
+      "status": "unpaid",
+      "paid_at": null,
+      "pay_by": null,
+      "fee": 30,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-19T11:00:00+07:00",
+        "event": "สร้างคำสั่งซื้อแบบเก็บเงินปลายทาง"
+      },
+      {
+        "at": "2026-10-19T16:00:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-21T14:10:00+07:00",
+        "event": "ผู้รับปฏิเสธการรับพัสดุแบบเก็บเงินปลายทาง"
+      },
+      {
+        "at": "2026-10-26T11:30:00+07:00",
+        "event": "พัสดุตีกลับถึงคลังสินค้า"
+      }
+    ],
+    "notes": [
+      "ผู้รับปฏิเสธการรับพัสดุเก็บเงินปลายทาง พัสดุตีกลับถึงคลังสินค้าแล้ว",
+      "คำสั่งซื้อนี้ไม่มียอดต้องชำระ และนับเป็นการปฏิเสธรับพัสดุเก็บเงินปลายทาง 1 ครั้ง"
+    ]
+  },
+  {
+    "id": "BT2610-0089",
+    "channel": "website",
+    "status": "return_requested",
+    "ordered_at": "2026-10-19T09:10:00+07:00",
+    "items": [
+      {
+        "product_id": "p-025",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 1290
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "นนทบุรี",
+      "tracking_no": "SW204584471TH",
+      "shipped_at": "2026-10-19T14:00:00+07:00",
+      "delivered_at": "2026-10-21T11:45:00+07:00",
+      "estimated_delivery": "2026-10-21"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-19T09:12:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-19T09:10:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-19T09:12:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-19T14:00:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-21T11:45:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      },
+      {
+        "at": "2026-10-26T19:30:00+07:00",
+        "event": "ขอคืนสินค้าเพราะเปลี่ยนใจ สินค้ายังไม่ได้ใช้งาน"
+      },
+      {
+        "at": "2026-10-27T10:15:00+07:00",
+        "event": "อนุมัติคำขอคืนสินค้า รอรับสินค้าคืน"
+      }
+    ],
+    "notes": [
+      "คำขอคืนสินค้าเพราะเปลี่ยนใจได้รับอนุมัติแล้ว ต้องส่งสินค้าคืนภายในวันที่ 1 พ.ย. 2026",
+      "การคืนเพราะเปลี่ยนใจ ลูกค้าเป็นผู้ชำระค่าส่งคืน",
+      "ร้านคืนเงินค่าสินค้า 1,290 บาทหลังได้รับและตรวจสินค้าที่ส่งคืนแล้ว"
+    ]
+  },
+  {
+    "id": "BT2610-0074",
+    "channel": "line",
+    "status": "delivered",
+    "ordered_at": "2026-10-16T12:30:00+07:00",
+    "items": [
+      {
+        "product_id": "p-053",
+        "variant": null,
+        "qty": 2,
+        "unit_price": 359
+      },
+      {
+        "product_id": "p-048",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 229
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "ระยอง",
+      "tracking_no": "SW204470985TH",
+      "shipped_at": "2026-10-16T16:20:00+07:00",
+      "delivered_at": "2026-10-19T10:05:00+07:00",
+      "estimated_delivery": "2026-10-20"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "partially_refunded",
+      "paid_at": "2026-10-16T12:33:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": {
+        "amount": 359,
+        "at": "2026-10-21T14:00:00+07:00",
+        "reason": "คุกกี้เนยสด 1 กระป๋องบุบเสียหายระหว่างขนส่ง"
+      }
+    },
+    "timeline": [
+      {
+        "at": "2026-10-16T12:30:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-16T12:33:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-16T16:20:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-19T10:05:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      },
+      {
+        "at": "2026-10-19T18:40:00+07:00",
+        "event": "แจ้งคุกกี้เนยสด 1 กระป๋องบุบ ส่งรูปถ่ายแล้ว"
+      },
+      {
+        "at": "2026-10-21T14:00:00+07:00",
+        "event": "คืนเงินบางส่วน 359 บาทผ่านพร้อมเพย์แล้ว"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0066",
+    "channel": "line",
+    "status": "delivered",
+    "ordered_at": "2026-10-15T11:10:00+07:00",
+    "items": [
+      {
+        "product_id": "p-037",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 450
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "เพชรบุรี",
+      "tracking_no": "SW204451370TH",
+      "shipped_at": "2026-10-15T15:30:00+07:00",
+      "delivered_at": "2026-10-17T12:00:00+07:00",
+      "estimated_delivery": "2026-10-19"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-10-15T11:12:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-10-15T11:10:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-15T11:12:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-15T15:30:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-10-17T12:00:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      }
+    ],
+    "notes": [
+      "บัญชีนี้เป็นสมาชิกระดับ Silver จึงได้ส่งฟรีแบบส่งธรรมดา"
+    ]
+  },
+  {
+    "id": "BT2610-0052",
+    "channel": "website",
+    "status": "cancelled",
+    "ordered_at": "2026-10-12T10:30:00+07:00",
+    "items": [
+      {
+        "product_id": "p-006",
+        "variant": "สีดำ",
+        "qty": 2,
+        "unit_price": 490
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "ตรัง",
+      "tracking_no": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "estimated_delivery": null
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "refunded",
+      "paid_at": "2026-10-12T10:32:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": {
+        "amount": 980,
+        "at": "2026-10-15T11:00:00+07:00",
+        "reason": "สีดำหมดสต็อก ร้านยกเลิกคำสั่งซื้อและคืนเงินเต็มจำนวน"
+      }
+    },
+    "timeline": [
+      {
+        "at": "2026-10-12T10:30:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-10-12T10:32:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-10-14T09:00:00+07:00",
+        "event": "ร้านยกเลิกคำสั่งซื้อ: แก้วเก็บความเย็นสีดำหมดสต็อก"
+      },
+      {
+        "at": "2026-10-15T11:00:00+07:00",
+        "event": "คืนเงิน 980 บาทผ่านพร้อมเพย์แล้ว"
+      }
+    ],
+    "notes": [
+      "แก้วเก็บความเย็นสีดำหมดสต็อก ร้านยกเลิกคำสั่งซื้อและคืนเงินเต็มจำนวน"
+    ]
+  },
+  {
+    "id": "BT2609-0412",
+    "channel": "website",
+    "status": "refunded",
+    "ordered_at": "2026-09-15T19:20:00+07:00",
+    "items": [
+      {
+        "product_id": "p-083",
+        "variant": "L",
+        "qty": 1,
+        "unit_price": 590
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 45,
+      "surcharge": 0,
+      "province": "ลำพูน",
+      "tracking_no": "SW203915702TH",
+      "shipped_at": "2026-09-16T10:10:00+07:00",
+      "delivered_at": "2026-09-18T14:30:00+07:00",
+      "estimated_delivery": "2026-09-21"
+    },
+    "payment": {
+      "method": "card",
+      "status": "refunded",
+      "paid_at": "2026-09-15T19:21:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": {
+        "amount": 590,
+        "at": "2026-09-26T10:00:00+07:00",
+        "reason": "คืนสินค้าเพราะไซซ์ไม่พอดี ได้รับสินค้าคืนครบแล้ว"
+      }
+    },
+    "timeline": [
+      {
+        "at": "2026-09-15T19:20:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-09-15T19:21:00+07:00",
+        "event": "ชำระเงินด้วยบัตรแล้ว"
+      },
+      {
+        "at": "2026-09-16T10:10:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-09-18T14:30:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      },
+      {
+        "at": "2026-09-19T20:05:00+07:00",
+        "event": "ขอคืนสินค้า: ไซซ์ไม่พอดี"
+      },
+      {
+        "at": "2026-09-25T15:40:00+07:00",
+        "event": "ร้านได้รับสินค้าคืนแล้ว"
+      },
+      {
+        "at": "2026-09-26T10:00:00+07:00",
+        "event": "คืนเงิน 590 บาทเข้าบัตรที่ใช้ชำระแล้ว"
+      }
+    ],
+    "notes": [
+      "คืนเงินเฉพาะค่าสินค้า 590 บาท ไม่รวมค่าส่ง 45 บาท เพราะเป็นการคืนเพราะเปลี่ยนใจ"
+    ]
+  },
+  {
+    "id": "BT2609-0388",
+    "channel": "website",
+    "status": "delivered",
+    "ordered_at": "2026-09-09T20:15:00+07:00",
+    "items": [
+      {
+        "product_id": "p-012",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 1590
+      },
+      {
+        "product_id": "p-078",
+        "variant": null,
+        "qty": 1,
+        "unit_price": 1290
+      }
+    ],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส",
+      "service": "ส่งธรรมดา",
+      "fee": 0,
+      "surcharge": 0,
+      "province": "กรุงเทพมหานคร",
+      "tracking_no": "SW203820493TH",
+      "shipped_at": "2026-09-10T10:30:00+07:00",
+      "delivered_at": "2026-09-11T15:20:00+07:00",
+      "estimated_delivery": "2026-09-12"
+    },
+    "payment": {
+      "method": "promptpay",
+      "status": "paid",
+      "paid_at": "2026-09-09T20:16:00+07:00",
+      "pay_by": null,
+      "fee": 0,
+      "refund": null
+    },
+    "timeline": [
+      {
+        "at": "2026-09-09T20:15:00+07:00",
+        "event": "สร้างคำสั่งซื้อ"
+      },
+      {
+        "at": "2026-09-09T20:16:00+07:00",
+        "event": "ชำระเงินผ่านพร้อมเพย์แล้ว"
+      },
+      {
+        "at": "2026-09-10T10:30:00+07:00",
+        "event": "ส่งมอบให้ส่งไวเอ็กซ์เพรสแล้ว"
+      },
+      {
+        "at": "2026-09-11T15:20:00+07:00",
+        "event": "จัดส่งสำเร็จ"
+      }
+    ],
+    "notes": []
+  }
+]

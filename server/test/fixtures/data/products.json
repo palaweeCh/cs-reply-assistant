@@ -1,0 +1,167 @@
+{
+  "as_of": "2026-10-28",
+  "currency": "THB",
+  "categories": [
+    {
+      "id": "home",
+      "name": "ของใช้ในบ้าน",
+      "line": "บ้านสบายดีโฮม"
+    },
+    {
+      "id": "bedding",
+      "name": "เครื่องนอน",
+      "line": "บ้านสบายดีสลีป"
+    },
+    {
+      "id": "kitchen",
+      "name": "ครัว",
+      "line": "บ้านสบายดีคิทเช่น"
+    }
+  ],
+  "products": [
+    {
+      "id": "p-001",
+      "sku": "HOM-001",
+      "name": "กระติกน้ำสแตนเลส 750 มล.",
+      "category": "home",
+      "price": null,
+      "sale_price": null,
+      "sale_start": "2026-10-25",
+      "sale_end": "2026-11-11",
+      "sale_label": "11.11 ลดส่งท้ายปี",
+      "variants": [
+        {
+          "sku": "HOM-001-CR",
+          "name": "สีครีม",
+          "price": 390,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-001-SG",
+          "name": "สีเขียวเซจ",
+          "price": 390,
+          "sale_price": 350,
+          "stock": "out_of_stock",
+          "restock_date": "2026-11-05"
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เก็บความเย็นได้ 24 ชั่วโมงและเก็บความร้อนได้ 12 ชั่วโมง",
+      "specs": {
+        "ความจุ": "750 มล.",
+        "วัสดุ": "สแตนเลส 304"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 6,
+        "details": "รับประกันฝาและซีลยางจากการใช้งานปกติ"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในกล่องเดิม",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กระติก"
+      ]
+    },
+    {
+      "id": "p-002",
+      "sku": "BED-001",
+      "name": "หมอนยางพาราทรงคลื่น",
+      "category": "bedding",
+      "price": 890,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หมอนยางพาราแท้ทรงคลื่นช่วยรองรับต้นคอ ปลอกถอดซักได้",
+      "specs": {
+        "ขนาด": "60 x 40 x 12 ซม."
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในกล่องเดิม",
+      "final_sale": false,
+      "bulky": true,
+      "bundle_items": null,
+      "tags": []
+    },
+    {
+      "id": "p-003",
+      "sku": "KIT-001",
+      "name": "แก้วเซรามิกพร้อมฝา 350 มล.",
+      "category": "kitchen",
+      "price": null,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "KIT-001-WH",
+          "name": "สีขาว",
+          "price": 250,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "แก้วเซรามิกเคลือบด้านพร้อมฝาไม้ไผ่",
+      "specs": {},
+      "usage": "ใช้กับไมโครเวฟได้ แต่ต้องถอดฝาไม้ไผ่ออกก่อน",
+      "care": "ตัวแก้วล้างด้วยเครื่องล้างจานได้ ฝาไม้ไผ่ให้ล้างด้วยมือ",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในกล่องเดิม",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": []
+    },
+    {
+      "id": "p-004",
+      "sku": "BED-002",
+      "name": "ผ้าห่มนาโน 6 ฟุต",
+      "category": "bedding",
+      "price": 590,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "preorder",
+      "restock_date": "2026-11-10",
+      "description": "ผ้าห่มนาโนเนื้อนุ่ม น้ำหนักเบา",
+      "specs": {},
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในกล่องเดิม",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": []
+    }
+  ]
+}

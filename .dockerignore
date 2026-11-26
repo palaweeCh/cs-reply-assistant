@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+**/dist-mock
+.local
+.model-cache
+.git
+web/screenshots
+web/test-results
+web/playwright-report
+server/.env
+**/.env
+*.log

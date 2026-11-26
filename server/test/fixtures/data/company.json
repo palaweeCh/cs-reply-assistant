@@ -1,0 +1,10 @@
+{
+  "name": "ร้านบ้านสบายดี",
+  "legal_name": "บริษัท บ้านสบายดี เทรดดิ้ง จำกัด (บริษัทสมมติ)",
+  "support_hours": "ทุกวัน 09:00–20:00",
+  "contacts": { "line": "@baansabaidee", "phone": "02-000-0456", "email": "help@baansabaidee.example" },
+  "escalation": [
+    { "topic": "payment", "team": "ทีมการเงินของร้าน", "contact": "finance@baansabaidee.example" },
+    { "topic": "shipping", "team": "ทีมจัดส่ง", "contact": "ช่องทาง #cs-shipping ใน Slack ภายใน" }
+  ]
+}

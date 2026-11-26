@@ -1,0 +1,24 @@
+# SITE_ADDRESS is the public domain (e.g. cs-demo.example.com). "localhost" serves a local self-signed site.
+{$SITE_ADDRESS:localhost} {
+	encode zstd gzip
+
+	# Caddy replaces any incoming X-Forwarded-For with the real client address,
+	# so the API (TRUST_PROXY=1) sees an IP a visitor cannot spoof.
+	handle /api/* {
+		reverse_proxy server:4000
+	}
+
+	handle {
+		root * /srv
+		try_files {path} /index.html
+		file_server
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+		-Server
+	}
+}

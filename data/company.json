@@ -1,0 +1,15 @@
+{
+  "name": "บริษัท ใบเตย ไลฟ์สไตล์ จำกัด",
+  "product": "ใบเตยช็อป — ของใช้ดี ๆ สำหรับบ้านและชีวิตประจำวัน",
+  "product_en": "BaiToey Shop",
+  "support_hours": "แชต LINE OA และเว็บไซต์ ทุกวัน 09:00–21:00 น. · โทรศัพท์ จันทร์–ศุกร์ 09:00–18:00 น.",
+  "escalation": [
+    { "topic": "chat", "team": "ทีมแอดมินแชท (หัวหน้ากะ)", "contact": "กลุ่ม LINE ภายใน \"แอดมินใบเตย\"" },
+    { "topic": "warehouse", "team": "ทีมคลังสินค้า (สต็อก แพ็ก และขนส่ง)", "contact": "warehouse@baitoey.example" },
+    { "topic": "finance_refund", "team": "ทีมการเงินและคืนเงิน", "contact": "finance@baitoey.example" },
+    { "topic": "claims", "team": "ทีมเคลมสินค้าและศูนย์บริการใบเตย", "contact": "claims@baitoey.example" },
+    { "topic": "marketing", "team": "ทีมการตลาดและโปรโมชั่น", "contact": "marketing@baitoey.example" },
+    { "topic": "bulk", "team": "ทีมขายองค์กรและสั่งจำนวนมาก", "contact": "bulk@baitoey.example" },
+    { "topic": "privacy", "team": "ผู้ดูแลข้อมูลส่วนบุคคล", "contact": "privacy@baitoey.example" }
+  ]
+}

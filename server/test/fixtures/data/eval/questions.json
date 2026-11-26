@@ -1,0 +1,7 @@
+[
+  {"id": "q-001", "order_id": "BT2610-0001", "question": "ค่าจัดส่งของคำสั่งซื้อนี้กี่บาทคะ", "category": "order_specific", "expect": "answer", "must_include": [["ส่งฟรี"]], "must_not_include": ["40 บาท"], "relevant_sources": ["order:BT2610-0001#shipping", "manual:shipping#shipping-fees"]},
+  {"id": "q-002", "order_id": null, "question": "ขอคืนสินค้าได้ภายในกี่วันคะ", "category": "policy", "expect": "answer", "must_include": [["7 วัน"]], "must_not_include": [], "relevant_sources": ["manual:returns#return-conditions"]},
+  {"id": "q-003", "order_id": null, "question": "ร้านรับชำระเงินเป็นคริปโตไหมคะ", "category": "not_found", "expect": "not_found", "must_include": [], "must_not_include": [], "relevant_sources": []},
+  {"id": "q-004", "order_id": "BT2610-0001", "question": "ออเดอร์ BT2610-0003 ได้ของแถมเป็นอะไรคะ", "category": "cross_order_trap", "expect": "not_found", "must_include": [], "must_not_include": ["ถุงผ้า"], "relevant_sources": []},
+  {"id": "q-005", "order_id": null, "question": "แก้วเซรามิกเข้าไมโครเวฟได้ไหมคะ", "category": "product", "expect": "answer", "must_include": [["ถอดฝา"]], "must_not_include": [], "relevant_sources": ["product:p-003", "chat:chat-0002"]}
+]

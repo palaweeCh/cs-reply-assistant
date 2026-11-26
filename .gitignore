@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.local/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+coverage/
+.model-cache/
+web/test-results/
+web/playwright-report/
+web/screenshots/
+/screenshots/

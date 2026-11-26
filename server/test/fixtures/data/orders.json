@@ -1,0 +1,63 @@
+[
+  {
+    "id": "BT2610-0001",
+    "channel": "website",
+    "status": "shipped",
+    "ordered_at": "2026-10-20T14:32:00+07:00",
+    "items": [
+      { "product_id": "p-001", "variant": "สีครีม", "qty": 1, "unit_price": 390 },
+      { "product_id": "p-003", "variant": "สีขาว", "qty": 2, "unit_price": 250 }
+    ],
+    "discounts": [{ "label": "คูปอง NEWBIE100", "amount": 100 }],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส (ขนส่งสมมติ)", "service": "ส่งธรรมดา", "fee": 0, "surcharge": 0, "province": "เชียงใหม่",
+      "tracking_no": "SW123456789TH", "shipped_at": "2026-10-21T10:05:00+07:00", "delivered_at": null,
+      "estimated_delivery": "2026-10-23"
+    },
+    "payment": { "method": "promptpay", "status": "paid", "paid_at": "2026-10-20T14:40:00+07:00", "pay_by": null, "fee": 0, "refund": null },
+    "timeline": [
+      { "at": "2026-10-20T14:32:00+07:00", "event": "สร้างคำสั่งซื้อ" },
+      { "at": "2026-10-20T14:40:00+07:00", "event": "ชำระเงินแล้ว" },
+      { "at": "2026-10-21T10:05:00+07:00", "event": "ส่งพัสดุแล้ว" }
+    ],
+    "notes": []
+  },
+  {
+    "id": "BT2610-0002",
+    "channel": "line",
+    "status": "awaiting_payment",
+    "ordered_at": "2026-10-21T19:10:00+07:00",
+    "items": [{ "product_id": "p-003", "variant": "สีขาว", "qty": 1, "unit_price": 250 }],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส (ขนส่งสมมติ)", "service": "ส่งธรรมดา", "fee": 40, "surcharge": 50, "province": "แม่ฮ่องสอน",
+      "tracking_no": null, "shipped_at": null, "delivered_at": null, "estimated_delivery": null
+    },
+    "payment": { "method": "bank_transfer", "status": "unpaid", "paid_at": null, "pay_by": "2026-10-22T23:59:00+07:00", "fee": 0, "refund": null },
+    "timeline": [{ "at": "2026-10-21T19:10:00+07:00", "event": "สร้างคำสั่งซื้อ" }],
+    "notes": ["ปลายทางเป็นพื้นที่ห่างไกล จึงมีค่าส่งพื้นที่ห่างไกล 50 บาท"]
+  },
+  {
+    "id": "BT2610-0003",
+    "channel": "marketplace",
+    "status": "delivered",
+    "ordered_at": "2026-10-18T09:00:00+07:00",
+    "items": [{ "product_id": "p-004", "variant": null, "qty": 1, "unit_price": 590 }],
+    "discounts": [],
+    "shipping": {
+      "carrier": "ส่งไวเอ็กซ์เพรส (ขนส่งสมมติ)", "service": "ส่งธรรมดา", "fee": 0, "surcharge": 0, "province": "ขอนแก่น",
+      "tracking_no": "SW555000111TH", "shipped_at": "2026-10-19T11:00:00+07:00", "delivered_at": "2026-10-21T15:20:00+07:00",
+      "estimated_delivery": "2026-10-22"
+    },
+    "payment": {
+      "method": "cod", "status": "partially_refunded", "paid_at": "2026-10-21T15:20:00+07:00", "pay_by": null, "fee": 30,
+      "refund": { "amount": 90, "at": "2026-10-24T11:00:00+07:00", "reason": "ผ้าห่มมีตำหนิเล็กน้อย ลูกค้าเลือกรับส่วนลดแทนการคืนสินค้า" }
+    },
+    "timeline": [
+      { "at": "2026-10-18T09:00:00+07:00", "event": "สร้างคำสั่งซื้อ" },
+      { "at": "2026-10-19T11:00:00+07:00", "event": "ส่งพัสดุแล้ว" },
+      { "at": "2026-10-21T15:20:00+07:00", "event": "จัดส่งสำเร็จ เก็บเงินปลายทางแล้ว" }
+    ],
+    "notes": ["คำสั่งซื้อนี้ได้รับของแถมเป็นถุงผ้าลายช้าง 1 ใบ"]
+  }
+]

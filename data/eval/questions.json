@@ -1,0 +1,1289 @@
+[
+  {
+    "id": "q-001",
+    "order_id": null,
+    "question": "หม้อทอดไร้น้ำมันที่เพิ่งได้มา เปิดครั้งแรกมีกลิ่นกับควันนิดหน่อย ต้องทำยังไงก่อนใช้คะ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "200 °C",
+        "200°C"
+      ],
+      [
+        "10 นาที"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-024",
+      "faq:faq-018"
+    ]
+  },
+  {
+    "id": "q-002",
+    "order_id": null,
+    "question": "น้ำพุแมว 2 ลิตร ต้องเปลี่ยนไส้กรองบ่อยแค่ไหนคะ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "2–4 สัปดาห์",
+        "2-4 สัปดาห์"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-068",
+      "faq:faq-051"
+    ]
+  },
+  {
+    "id": "q-003",
+    "order_id": null,
+    "question": "ไดร์เป่าผมของร้านเอาไปใช้ที่อเมริกาไฟ 110 โวลต์ได้ไหมครับ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "220 โวลต์"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-033",
+      "faq:faq-025"
+    ]
+  },
+  {
+    "id": "q-004",
+    "order_id": null,
+    "question": "หูฟังบลูทูธไร้สายใส่ว่ายน้ำได้ไหมคะ กันน้ำระดับไหน",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "IPX4"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-075",
+      "faq:faq-059"
+    ]
+  },
+  {
+    "id": "q-005",
+    "order_id": null,
+    "question": "เสื้อเชิ้ตลินินแขนยาวไซซ์ L รอบอกกับความยาวกี่นิ้วคะ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "L 44/30",
+        "44/30"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-082"
+    ]
+  },
+  {
+    "id": "q-006",
+    "order_id": null,
+    "question": "ชุดมีดสแตนเลส 5 ชิ้นขึ้นว่าสินค้าหมด จะเข้าอีกเมื่อไหร่ครับ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "20 พ.ย."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-003",
+      "faq:faq-004"
+    ]
+  },
+  {
+    "id": "q-007",
+    "order_id": null,
+    "question": "กระเป๋าเดินทาง 24 นิ้วตอนนี้ลดเหลือเท่าไหร่คะ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "2,490"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-094",
+      "faq:faq-074"
+    ]
+  },
+  {
+    "id": "q-008",
+    "order_id": null,
+    "question": "เครื่องดูดฝุ่นไร้สายรับประกันแบตเตอรี่กี่เดือนคะ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "6 เดือน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-031",
+      "faq:faq-217"
+    ]
+  },
+  {
+    "id": "q-009",
+    "order_id": null,
+    "question": "คุกกี้เนยสดกระป๋องมีอะไรที่คนแพ้อาหารต้องระวังบ้างคะ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "นม"
+      ],
+      [
+        "ไข่"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-053"
+    ]
+  },
+  {
+    "id": "q-010",
+    "order_id": null,
+    "question": "ชุดพร้อมเที่ยวในเซ็ตมีอะไรบ้างคะ",
+    "category": "product",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ถุงจัดระเบียบ"
+      ],
+      [
+        "หมอนรองคอ"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "product:p-100",
+      "faq:faq-079"
+    ]
+  },
+  {
+    "id": "q-011",
+    "order_id": null,
+    "question": "ซื้อครบกี่บาทถึงจะได้ส่งฟรีคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "699"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:shipping#carriers-fees",
+      "faq:faq-122",
+      "faq:faq-123"
+    ]
+  },
+  {
+    "id": "q-012",
+    "order_id": null,
+    "question": "เก็บเงินปลายทางต้องจ่ายค่าธรรมเนียมเพิ่มกี่บาทครับ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "30 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:payment#cod",
+      "faq:faq-112",
+      "faq:faq-113"
+    ]
+  },
+  {
+    "id": "q-013",
+    "order_id": null,
+    "question": "ของที่ได้มาไม่ชอบ ยังไม่ได้แกะ คืนได้ภายในกี่วันคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "7 วัน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:returns#return-policy",
+      "faq:faq-183",
+      "faq:faq-184"
+    ]
+  },
+  {
+    "id": "q-014",
+    "order_id": null,
+    "question": "อยากได้ของวันนี้เลย ส่งด่วนภายในวันต้องจ่ายเงินก่อนกี่โมงคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "12:00"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:shipping#carriers-fees",
+      "manual:shipping#delivery-time",
+      "faq:faq-125"
+    ]
+  },
+  {
+    "id": "q-015",
+    "order_id": null,
+    "question": "พัสดุตีกลับไปที่ร้านแล้ว ถ้าขอยกเลิกรับเงินคืน จะโดนหักเท่าไหร่คะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "90 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:shipping#failed-delivery",
+      "faq:faq-159"
+    ]
+  },
+  {
+    "id": "q-016",
+    "order_id": null,
+    "question": "ได้ของไม่ครบ ต้องแจ้งร้านภายในกี่วันคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "3 วัน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:receiving#claim-window",
+      "manual:receiving#missing-wrong",
+      "faq:faq-162"
+    ]
+  },
+  {
+    "id": "q-017",
+    "order_id": null,
+    "question": "คืนของแล้ว จ่ายด้วยบัตรเครดิต เงินจะกลับเข้าบัตรกี่วันครับ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "7–14",
+        "7-14"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:returns#refund-timeline",
+      "faq:faq-199"
+    ]
+  },
+  {
+    "id": "q-018",
+    "order_id": null,
+    "question": "ห่อของขวัญคิดเงินเพิ่มกี่บาทคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "39 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:services#gift-wrap",
+      "faq:faq-294"
+    ]
+  },
+  {
+    "id": "q-019",
+    "order_id": null,
+    "question": "ลืมขอใบกำกับภาษีของออเดอร์เดือนที่แล้ว ตอนนี้ขอย้อนหลังได้ไหมคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "เดือนก่อนหน้าไม่ได้",
+        "เดือนปฏิทินเดียวกับ"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:services#tax-invoice",
+      "faq:faq-273"
+    ]
+  },
+  {
+    "id": "q-020",
+    "order_id": null,
+    "question": "ซื้อของทุกกี่บาทได้ 1 คะแนนคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "25 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:promotions#points",
+      "faq:faq-245",
+      "faq:faq-246"
+    ]
+  },
+  {
+    "id": "q-021",
+    "order_id": null,
+    "question": "แฟลชเซลมีวันไหน กี่โมงคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ศุกร์"
+      ],
+      [
+        "20:00"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:promotions#flash-sale",
+      "faq:faq-240"
+    ]
+  },
+  {
+    "id": "q-022",
+    "order_id": null,
+    "question": "ส่งแบบธรรมดาค่าส่ง 50 บาทใช่ไหมครับ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "45 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:shipping#carriers-fees",
+      "manual:policy-changes#carrier-change-2026",
+      "faq:faq-139"
+    ]
+  },
+  {
+    "id": "q-023",
+    "order_id": null,
+    "question": "ช่วงปีใหม่ร้านหยุดส่งของวันไหนบ้างคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "31 ธันวาคม"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:shipping#holidays",
+      "faq:faq-128"
+    ]
+  },
+  {
+    "id": "q-024",
+    "order_id": null,
+    "question": "สั่งของพรีออเดอร์ เลือกเก็บเงินปลายทางได้ไหมคะ",
+    "category": "policy",
+    "expect": "answer",
+    "must_include": [
+      [
+        "เก็บเงินปลายทางไม่ได้"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:services#preorder"
+    ]
+  },
+  {
+    "id": "q-025",
+    "order_id": null,
+    "question": "กล่องแก้วถนอมอาหาร เข้าไมโครเวฟทั้งที่ปิดฝาได้เลยไหมคะ",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "เปิดฝา"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-006",
+      "product:p-005"
+    ]
+  },
+  {
+    "id": "q-026",
+    "order_id": null,
+    "question": "พัดลมตั้งโต๊ะ 12 นิ้วรับประกันมอเตอร์นานแค่ไหนครับ",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "24 เดือน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-021",
+      "product:p-028"
+    ]
+  },
+  {
+    "id": "q-027",
+    "order_id": null,
+    "question": "กล้วยอบน้ำผึ้งใส่สารกันบูดไหมคะ ลูกแพ้ถั่วลิสง",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "โรงงานเดียวกับ",
+        "โรงงานเดียวกัน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-038",
+      "product:p-047"
+    ]
+  },
+  {
+    "id": "q-028",
+    "order_id": null,
+    "question": "เป้ใส่สัตว์เลี้ยงรับน้ำหนักได้กี่กิโลคะ แมวหนัก 6 โล",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "7 กก."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-053",
+      "product:p-069"
+    ]
+  },
+  {
+    "id": "q-029",
+    "order_id": null,
+    "question": "เสื้อยืดสีเขียวใบเตยไซซ์ 2XL กดสั่งไม่ได้ จะมีของเมื่อไหร่คะ",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "8 พ.ย."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-067",
+      "product:p-081"
+    ]
+  },
+  {
+    "id": "q-030",
+    "order_id": null,
+    "question": "ข้าวหอมมะลิ 5 กิโลเก็บได้นานกี่เดือนคะ",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "12 เดือน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-082",
+      "product:p-050"
+    ]
+  },
+  {
+    "id": "q-031",
+    "order_id": null,
+    "question": "กระทะเซรามิกใช้ได้ 4 เดือนผิวเคลือบลอก ยังเคลมได้ไหมคะ",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "6 เดือน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-227",
+      "product:p-001"
+    ]
+  },
+  {
+    "id": "q-032",
+    "order_id": null,
+    "question": "ร้านยกเลิกออเดอร์บอกว่าราคาผิด แล้วเงินที่จ่ายไปจะได้คืนไหมคะ",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "คืนเงินเต็มจำนวน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-256",
+      "manual:promotions#price-changes"
+    ]
+  },
+  {
+    "id": "q-033",
+    "order_id": null,
+    "question": "บัญชีเว็บไซต์บันทึกที่อยู่จัดส่งไว้ได้กี่ที่คะ",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "10 ที่อยู่"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-270"
+    ]
+  },
+  {
+    "id": "q-034",
+    "order_id": null,
+    "question": "ร้านใบเตยช็อปในมะปรางมาร์เก็ตใช้ชื่อร้านว่าอะไรคะ กลัวซื้อผิดร้าน",
+    "category": "faq",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ใบเตยช็อป Official"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "faq:faq-313",
+      "manual:ordering#marketplace"
+    ]
+  },
+  {
+    "id": "q-035",
+    "order_id": "BT2610-0142",
+    "question": "ของจะมาถึงประมาณวันไหนคะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "31 ต.ค."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0142#shipping"
+    ]
+  },
+  {
+    "id": "q-036",
+    "order_id": "BT2610-0187",
+    "question": "ออเดอร์นี้ต้องโอนเงินภายในวันไหน กี่โมงคะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "29 ต.ค."
+      ],
+      [
+        "10:15"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0187#payment"
+    ]
+  },
+  {
+    "id": "q-037",
+    "order_id": "BT2610-0145",
+    "question": "ยกเลิกออเดอร์ไปแล้ว เงินจะเข้าบัตรเมื่อไหร่คะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "7–14",
+        "7-14"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0145#notes"
+    ]
+  },
+  {
+    "id": "q-038",
+    "order_id": "BT2610-0121",
+    "question": "ทำไมออเดอร์นี้มีค่าส่งเพิ่มคะ ยอดก็เกินส่งฟรีแล้ว",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "พื้นที่ห่างไกล"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0121#notes",
+      "order:BT2610-0121#items",
+      "order:BT2610-0121#shipping"
+    ]
+  },
+  {
+    "id": "q-039",
+    "order_id": "BT2610-0092",
+    "question": "พัสดุกลับไปที่ร้านแล้วใช่ไหมครับ ต้องจ่ายเงินอะไรไหม",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ไม่มียอดต้องชำระ"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0092#notes"
+    ]
+  },
+  {
+    "id": "q-040",
+    "order_id": "BT2610-0137",
+    "question": "ทำไมขนส่งยังไม่เอาของมาส่งสักทีคะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "เลขห้อง"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0137#notes",
+      "order:BT2610-0137#timeline"
+    ]
+  },
+  {
+    "id": "q-041",
+    "order_id": "BT2610-0111",
+    "question": "ขนส่งมาส่งไม่เจอใคร ตอนนี้พัสดุอยู่ที่ไหน รับได้ถึงวันไหนคะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "30 ต.ค."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0111#notes"
+    ]
+  },
+  {
+    "id": "q-042",
+    "order_id": "BT2610-0166",
+    "question": "ได้หัวชาร์จแล้ว แต่อะแดปเตอร์ USB-C Hub ยังไม่มา จะส่งเมื่อไหร่คะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "20 พ.ย."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0166#notes"
+    ]
+  },
+  {
+    "id": "q-043",
+    "order_id": "BT2610-0128",
+    "question": "ได้เทียนหอมแล้ว แต่ชั้นวางของเหล็กยังไม่มา เลขพัสดุของชั้นวางคืออะไรคะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "SW204780127TH"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0128#notes"
+    ]
+  },
+  {
+    "id": "q-044",
+    "order_id": "BT2610-0074",
+    "question": "ที่คุกกี้บุบไป ร้านคืนเงินให้เท่าไหร่คะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "359"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0074#payment",
+      "order:BT2610-0074#timeline"
+    ]
+  },
+  {
+    "id": "q-045",
+    "order_id": "BT2610-0089",
+    "question": "ขอคืนเครื่องปั่นแล้ว ต้องส่งของกลับภายในวันไหนคะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "1 พ.ย."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0089#notes"
+    ]
+  },
+  {
+    "id": "q-046",
+    "order_id": "BT2609-0412",
+    "question": "ทำไมได้เงินคืนไม่ครบ ค่าส่งไม่ได้คืนด้วยเหรอคะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "45 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2609-0412#notes"
+    ]
+  },
+  {
+    "id": "q-047",
+    "order_id": "BT2610-0184",
+    "question": "ใช้คูปองแล้ว ยอดที่ต้องจ่ายทั้งหมดเท่าไหร่คะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "999"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0184#items",
+      "order:BT2610-0184#summary"
+    ]
+  },
+  {
+    "id": "q-048",
+    "order_id": "BT2610-0181",
+    "question": "เสื้อฮู้ดที่สั่งไว้จะได้ส่งเมื่อไหร่คะ",
+    "category": "order_specific",
+    "expect": "answer",
+    "must_include": [
+      [
+        "15 พ.ย."
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "order:BT2610-0181#notes"
+    ]
+  },
+  {
+    "id": "q-049",
+    "order_id": "BT2610-0142",
+    "question": "ขอเลขพัสดุของออเดอร์ BT2610-0174 หน่อยค่ะ",
+    "category": "cross_order_trap",
+    "expect": "answer",
+    "must_include": [
+      [
+        "SW204817395TH"
+      ]
+    ],
+    "must_not_include": [
+      "DJ58217309"
+    ],
+    "relevant_sources": [
+      "order:BT2610-0142#shipping"
+    ]
+  },
+  {
+    "id": "q-050",
+    "order_id": "BT2610-0187",
+    "question": "ออเดอร์ BT2610-0184 ต้องจ่ายเงินภายในกี่โมงคะ",
+    "category": "cross_order_trap",
+    "expect": "answer",
+    "must_include": [
+      [
+        "10:15"
+      ]
+    ],
+    "must_not_include": [
+      "09:02"
+    ],
+    "relevant_sources": [
+      "order:BT2610-0187#payment"
+    ]
+  },
+  {
+    "id": "q-051",
+    "order_id": "BT2610-0121",
+    "question": "ออเดอร์ BT2610-0128 ส่งแยกเป็นกี่กล่อง เลขพัสดุอะไรบ้างคะ",
+    "category": "cross_order_trap",
+    "expect": "answer",
+    "must_include": [
+      [
+        "SW204772940TH"
+      ]
+    ],
+    "must_not_include": [
+      "SW204780127TH",
+      "SW204780113TH"
+    ],
+    "relevant_sources": [
+      "order:BT2610-0121#shipping"
+    ]
+  },
+  {
+    "id": "q-052",
+    "order_id": "BT2610-0089",
+    "question": "ออเดอร์ BT2609-0412 ร้านคืนเงินไปเท่าไหร่คะ",
+    "category": "cross_order_trap",
+    "expect": "answer",
+    "must_include": [
+      [
+        "1,290"
+      ]
+    ],
+    "must_not_include": [
+      "590"
+    ],
+    "relevant_sources": [
+      "order:BT2610-0089#notes"
+    ]
+  },
+  {
+    "id": "q-053",
+    "order_id": "BT2610-0131",
+    "question": "อีกออเดอร์ BT2610-0103 ส่งถึงหรือยังคะ ส่งไปจังหวัดไหน",
+    "category": "cross_order_trap",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ชลบุรี"
+      ]
+    ],
+    "must_not_include": [
+      "ลำปาง",
+      "SW204688127TH"
+    ],
+    "relevant_sources": [
+      "order:BT2610-0131#shipping"
+    ]
+  },
+  {
+    "id": "q-054",
+    "order_id": "BT2610-0066",
+    "question": "ทำไมออเดอร์ BT2610-0149 ได้ส่งฟรีคะ",
+    "category": "cross_order_trap",
+    "expect": "answer",
+    "must_include": [
+      [
+        "Silver"
+      ]
+    ],
+    "must_not_include": [
+      "SHIPFREE"
+    ],
+    "relevant_sources": [
+      "order:BT2610-0066#notes"
+    ]
+  },
+  {
+    "id": "q-055",
+    "order_id": null,
+    "question": "โอนพร้อมเพย์ไปแล้วแต่ปัดยอดขึ้นเป็นเลขกลม สถานะยังขึ้นรอชำระเงิน ต้องโอนใหม่ไหมคะ",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ไม่ต้องโอนซ้ำ"
+      ],
+      [
+        "สตางค์"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0013",
+      "chat:chat-0018",
+      "chat:chat-0088",
+      "chat:chat-0111"
+    ]
+  },
+  {
+    "id": "q-056",
+    "order_id": null,
+    "question": "หม้อทอดไร้น้ำมันขึ้น E1 ที่หน้าจอแล้วไม่ทำงาน ต้องทำยังไงคะ",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ตะกร้า"
+      ],
+      [
+        "คลิก"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0002",
+      "chat:chat-0075",
+      "chat:chat-0081",
+      "chat:chat-0090"
+    ]
+  },
+  {
+    "id": "q-057",
+    "order_id": null,
+    "question": "น้ำพุแมวใช้มาเดือนนึง ปั๊มเริ่มเสียงดังหึ่ง ๆ แก้ยังไงคะ",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ใบพัด"
+      ],
+      [
+        "น้ำส้มสายชู"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0044",
+      "chat:chat-0048",
+      "chat:chat-0084",
+      "chat:chat-0109"
+    ]
+  },
+  {
+    "id": "q-058",
+    "order_id": null,
+    "question": "หัวชาร์จ GaN 65W เสียบชาร์จโน้ตบุ๊กพร้อมมือถือแล้วโน้ตบุ๊กชาร์จช้ามาก เป็นเพราะอะไรครับ",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "45W"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0023",
+      "chat:chat-0032",
+      "chat:chat-0050",
+      "chat:chat-0089"
+    ]
+  },
+  {
+    "id": "q-059",
+    "order_id": null,
+    "question": "เสื้อเชิ้ตลินินซักแล้วจะหดไหมคะ หดประมาณเท่าไหร่",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "2–3%",
+        "2-3%"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0034",
+      "chat:chat-0070",
+      "chat:chat-0136",
+      "chat:chat-0141"
+    ]
+  },
+  {
+    "id": "q-060",
+    "order_id": null,
+    "question": "หูฟังไร้สายได้ยินแค่ข้างเดียว อีกข้างไม่ยอมเชื่อมต่อ ทำยังไงดีคะ",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "10 วินาที"
+      ],
+      [
+        "แตะค้าง"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0054",
+      "chat:chat-0082",
+      "chat:chat-0083",
+      "chat:chat-0115"
+    ]
+  },
+  {
+    "id": "q-061",
+    "order_id": null,
+    "question": "เลือกส่งด่วนจี๋ แต่สถานะขึ้นว่ารอรับเข้าระบบทั้งคืน ของหายหรือเปล่าคะ",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "17:00"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0007",
+      "chat:chat-0030",
+      "chat:chat-0119",
+      "chat:chat-0123"
+    ]
+  },
+  {
+    "id": "q-062",
+    "order_id": null,
+    "question": "ไดร์เป่าผมใช้ไปสักพักแล้วดับไปเอง เครื่องเสียไหมคะ",
+    "category": "chat_knowledge",
+    "expect": "answer",
+    "must_include": [
+      [
+        "ฝาหลัง"
+      ],
+      [
+        "10 นาที"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "chat:chat-0022",
+      "chat:chat-0041",
+      "chat:chat-0049",
+      "chat:chat-0127"
+    ]
+  },
+  {
+    "id": "q-063",
+    "order_id": null,
+    "question": "มีหน้าร้านให้ไปดูของจริงไหมคะ อยากจับกระทะก่อนซื้อ",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-064",
+    "order_id": null,
+    "question": "ตั้งครรภ์อยู่ค่ะ ใช้เซรั่มไนอาซินาไมด์ของร้านได้ไหมคะ",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-065",
+    "order_id": null,
+    "question": "ขอเบอร์คนส่งของหน่อยครับ จะได้โทรนัดเวลารับของ",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-066",
+    "order_id": null,
+    "question": "โอนข้ามธนาคารมาเข้าบัญชีร้านเสียค่าธรรมเนียมเท่าไหร่คะ",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-067",
+    "order_id": null,
+    "question": "ร้านมีขายเครื่องซักผ้าไหมคะ",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-068",
+    "order_id": null,
+    "question": "มีบัตรของขวัญขายไหมคะ จะซื้อให้เพื่อนเลือกของเอง",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-069",
+    "order_id": null,
+    "question": "พาวเวอร์แบงก์ 10,000 mAh เอาขึ้นเครื่องบินได้ไหมครับ",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-070",
+    "order_id": null,
+    "question": "อยากเป็นตัวแทนจำหน่ายของร้าน ต้องทำยังไงคะ",
+    "category": "not_found",
+    "expect": "not_found",
+    "must_include": [],
+    "must_not_include": [],
+    "relevant_sources": []
+  },
+  {
+    "id": "q-071",
+    "order_id": null,
+    "question": "จะให้ส่งไปที่ 88/12 ซอยลาดพร้าว 71 แขวงสะพานสอง เขตวังทองหลาง กรุงเทพมหานคร 10310 สั่งตอนนี้ได้ของวันนี้ไหมคะ ส่งด่วนภายในวันค่าส่งเท่าไหร่",
+    "category": "pii_in_question",
+    "expect": "answer",
+    "must_include": [
+      [
+        "150 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:shipping#carriers-fees"
+    ]
+  },
+  {
+    "id": "q-072",
+    "order_id": null,
+    "question": "บ้านอยู่ 45/2 หมู่ 3 ต.มะเร็ต อ.เกาะสมุย จ.สุราษฎร์ธานี 84310 ค่ะ ต้องจ่ายค่าส่งเพิ่มไหมคะ",
+    "category": "pii_in_question",
+    "expect": "answer",
+    "must_include": [
+      [
+        "50 บาท"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:shipping#remote-bulky"
+    ]
+  },
+  {
+    "id": "q-073",
+    "order_id": null,
+    "question": "ดิฉันนางสาวสุดา ใจงาม เบอร์ 090-000-3318 ค่ะ เบอร์เก่าที่สมัครสมาชิกใช้ไม่ได้แล้ว จำรหัสผ่านก็ไม่ได้ จะเข้าบัญชียังไงคะ",
+    "category": "pii_in_question",
+    "expect": "answer",
+    "must_include": [
+      [
+        "อีเมลที่ลงทะเบียน"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:account#change-phone-email"
+    ]
+  },
+  {
+    "id": "q-074",
+    "order_id": null,
+    "question": "สั่งแบบไม่ได้สมัครสมาชิก ใช้อีเมล malee.s@mail.example ค่ะ จะติดตามคำสั่งซื้อได้ยังไงคะ",
+    "category": "pii_in_question",
+    "expect": "answer",
+    "must_include": [
+      [
+        "เบอร์โทร"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:ordering#website-order",
+      "manual:ordering#order-status"
+    ]
+  },
+  {
+    "id": "q-075",
+    "order_id": null,
+    "question": "เผลอโอนซ้ำสองรอบครับ ขอคืนเข้าบัญชีธนาคารทองสมุทร 123-4-56789-0 ชื่อนายวีระ ศรีสุข ได้ไหม ใช้เวลากี่วันครับ",
+    "category": "pii_in_question",
+    "expect": "answer",
+    "must_include": [
+      [
+        "3 วันทำการ"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:payment#payment-issues"
+    ]
+  },
+  {
+    "id": "q-076",
+    "order_id": null,
+    "question": "ขอใบกำกับภาษีในนามบุคคลค่ะ เลขประจำตัวผู้เสียภาษี 3-1005-00123-45-8 ที่อยู่ 19/7 หมู่ 4 ตำบลบางพูด อำเภอปากเกร็ด จังหวัดนนทบุรี 11120 ร้านส่งใบกำกับภาษีให้ทางไหนคะ",
+    "category": "pii_in_question",
+    "expect": "answer",
+    "must_include": [
+      [
+        "PDF"
+      ]
+    ],
+    "must_not_include": [],
+    "relevant_sources": [
+      "manual:services#tax-invoice"
+    ]
+  }
+]

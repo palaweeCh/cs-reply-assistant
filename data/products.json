@@ -1,0 +1,4183 @@
+{
+  "as_of": "2026-10-28",
+  "currency": "THB",
+  "categories": [
+    {
+      "id": "kitchen",
+      "name": "ครัวและเครื่องครัว",
+      "line": "ใบเตยคิทเช่น"
+    },
+    {
+      "id": "home",
+      "name": "ของใช้ในบ้าน",
+      "line": "ใบเตยโฮม"
+    },
+    {
+      "id": "appliance",
+      "name": "เครื่องใช้ไฟฟ้าขนาดเล็ก",
+      "line": "ใบเตยอิเล็กทริก"
+    },
+    {
+      "id": "beauty",
+      "name": "สกินแคร์และความงาม",
+      "line": "ใบเตยโกลว์"
+    },
+    {
+      "id": "food",
+      "name": "ขนมและอาหารแห้ง",
+      "line": "ใบเตยสแน็ก"
+    },
+    {
+      "id": "pet",
+      "name": "ของใช้สัตว์เลี้ยง",
+      "line": "ใบเตยเพ็ท"
+    },
+    {
+      "id": "it",
+      "name": "อุปกรณ์มือถือและไอที",
+      "line": "ใบเตยเทค"
+    },
+    {
+      "id": "apparel",
+      "name": "เสื้อผ้า",
+      "line": "ใบเตยแวร์"
+    },
+    {
+      "id": "bags",
+      "name": "กระเป๋าและของใช้เดินทาง",
+      "line": "ใบเตยทราเวล"
+    }
+  ],
+  "products": [
+    {
+      "id": "p-001",
+      "sku": "KIT-001",
+      "name": "กระทะเคลือบเซรามิก ใบเตยคิทเช่น",
+      "category": "kitchen",
+      "price": null,
+      "sale_price": null,
+      "sale_start": "2026-10-25",
+      "sale_end": "2026-11-11",
+      "sale_label": "11.11 ช้อปส่งท้ายปี",
+      "variants": [
+        {
+          "sku": "KIT-001-24",
+          "name": "24 ซม.",
+          "price": 590,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "KIT-001-28",
+          "name": "28 ซม.",
+          "price": 790,
+          "sale_price": 690,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กระทะตัวอะลูมิเนียมเคลือบเซรามิกสีครีม ไม่ติดกระทะ ก้นกระทะเป็นสแตนเลสจึงใช้กับเตาแม่เหล็กไฟฟ้าได้ ลดราคาเฉพาะขนาด 28 ซม.",
+      "specs": {
+        "วัสดุ": "อะลูมิเนียม เคลือบเซรามิก ก้นสแตนเลส",
+        "เตาที่ใช้ได้": "เตาแก๊ส เตาไฟฟ้า เตาแม่เหล็กไฟฟ้า",
+        "ความลึก": "5.5 ซม.",
+        "ด้ามจับ": "ไม้บีช ทนความร้อนถึง 180 °C (ห้ามเข้าเตาอบ)"
+      },
+      "usage": null,
+      "care": "ใช้ตะหลิวไม้หรือซิลิโคน ห้ามใช้ฝอยขัดเหล็ก ล้างด้วยเครื่องล้างจานได้ แต่ล้างด้วยมือจะช่วยยืดอายุผิวเคลือบ ใช้ไฟกลางถึงอ่อน",
+      "warranty": {
+        "months": 6,
+        "details": "รับประกันผิวเคลือบลอกจากการใช้งานปกติ 6 เดือน ไม่รวมรอยขีดข่วนจากอุปกรณ์โลหะ"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กระทะ",
+        "เตาแม่เหล็กไฟฟ้า"
+      ]
+    },
+    {
+      "id": "p-002",
+      "sku": "KIT-002",
+      "name": "หม้อสแตนเลส 2 หู ฝาแก้ว 20 ซม.",
+      "category": "kitchen",
+      "price": 690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หม้อสแตนเลส 304 ก้น 3 ชั้น ความจุ 3 ลิตร ฝาแก้วนิรภัยมีรูระบายไอน้ำ",
+      "specs": {
+        "ความจุ": "3 ลิตร",
+        "วัสดุ": "สแตนเลส 304 ก้น 3 ชั้น",
+        "เตาที่ใช้ได้": "ทุกชนิด รวมเตาแม่เหล็กไฟฟ้า",
+        "เข้าเตาอบ": "ได้ถึง 200 °C เฉพาะตัวหม้อ ฝาแก้วห้ามเข้าเตาอบ"
+      },
+      "usage": null,
+      "care": "ล้างด้วยเครื่องล้างจานได้ คราบรุ้งบนสแตนเลสเช็ดออกด้วยน้ำส้มสายชูเจือจาง",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หม้อ",
+        "เตาแม่เหล็กไฟฟ้า"
+      ]
+    },
+    {
+      "id": "p-003",
+      "sku": "KIT-003",
+      "name": "ชุดมีดสแตนเลส 5 ชิ้น พร้อมแท่นเสียบไม้",
+      "category": "kitchen",
+      "price": 1290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "out_of_stock",
+      "restock_date": "2026-11-20",
+      "description": "มีดเชฟ มีดสไลซ์ มีดอเนกประสงค์ มีดปอก และกรรไกรครัว พร้อมแท่นเสียบไม้ยางพารา",
+      "specs": {
+        "วัสดุใบมีด": "สแตนเลสคาร์บอนสูง",
+        "ความยาวมีดเชฟ": "20 ซม.",
+        "จำนวน": "มีด 4 เล่ม กรรไกร 1 เล่ม แท่นเสียบ 1 ชิ้น"
+      },
+      "usage": null,
+      "care": "ล้างด้วยมือแล้วเช็ดให้แห้งทันที ห้ามเข้าเครื่องล้างจาน",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันเฉพาะเมื่อยังไม่แกะซีลกล่อง",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "มีด"
+      ]
+    },
+    {
+      "id": "p-004",
+      "sku": "KIT-004",
+      "name": "เขียงไม้ยางพารา 30×20 ซม.",
+      "category": "kitchen",
+      "price": 350,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เขียงไม้ยางพาราทั้งแผ่น หนา 2 ซม. มีร่องรับน้ำรอบขอบ",
+      "specs": {
+        "ขนาด": "30×20×2 ซม.",
+        "วัสดุ": "ไม้ยางพารา เคลือบน้ำมันสำหรับอาหาร"
+      },
+      "usage": null,
+      "care": "ล้างด้วยมือแล้วตั้งให้แห้ง ห้ามแช่น้ำและห้ามเข้าเครื่องล้างจาน ทาน้ำมันสำหรับเขียงเดือนละครั้งเพื่อกันไม้แตก",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เขียง"
+      ]
+    },
+    {
+      "id": "p-005",
+      "sku": "KIT-005",
+      "name": "กล่องถนอมอาหารแก้ว ชุด 3 ใบ",
+      "category": "kitchen",
+      "price": 459,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กล่องแก้วบอโรซิลิเกต 3 ขนาด 370, 640 และ 1,040 มล. ฝาล็อก 4 ด้าน",
+      "specs": {
+        "วัสดุ": "แก้วบอโรซิลิเกต ฝาพลาสติก PP ปลอด BPA",
+        "ไมโครเวฟ": "ได้ (เปิดฝาออกก่อน)",
+        "เตาอบ": "ได้ถึง 300 °C เฉพาะตัวแก้ว",
+        "ช่องแช่แข็ง": "ได้"
+      },
+      "usage": null,
+      "care": "ห้ามนำกล่องที่เย็นจัดเข้าเตาอบหรือไมโครเวฟทันที ปล่อยให้อุณหภูมิห้องก่อน",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กล่องอาหาร",
+        "ไมโครเวฟ"
+      ]
+    },
+    {
+      "id": "p-006",
+      "sku": "KIT-006",
+      "name": "แก้วเก็บความเย็นสแตนเลส 600 มล.",
+      "category": "kitchen",
+      "price": 490,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "KIT-006-CR",
+          "name": "สีครีม",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "KIT-006-GR",
+          "name": "สีเขียวใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "KIT-006-BK",
+          "name": "สีดำ",
+          "price": null,
+          "sale_price": null,
+          "stock": "out_of_stock",
+          "restock_date": "2026-11-05"
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "แก้วสแตนเลส 2 ชั้นสุญญากาศ ฝาสไลด์พร้อมหลอดสแตนเลส สั่งสกรีนโลโก้ได้เมื่อสั่งตั้งแต่ 50 ใบ",
+      "specs": {
+        "ความจุ": "600 มล.",
+        "เก็บความเย็น": "สูงสุด 24 ชั่วโมง",
+        "เก็บความร้อน": "สูงสุด 12 ชั่วโมง",
+        "วัสดุ": "สแตนเลส 304"
+      },
+      "usage": null,
+      "care": "ล้างด้วยมือ ห้ามเข้าเครื่องล้างจานเพราะสีด้านนอกจะซีด ไม่ควรใส่เครื่องดื่มอัดแก๊สแล้วปิดฝาสนิท",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "แก้วน้ำ",
+        "สกรีนโลโก้"
+      ]
+    },
+    {
+      "id": "p-007",
+      "sku": "KIT-007",
+      "name": "ชุดช้อนส้อมสแตนเลส 24 ชิ้น",
+      "category": "kitchen",
+      "price": 790,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ช้อน ส้อม มีดทาเนย และช้อนชา อย่างละ 6 ชิ้น ผิวด้านสีเงิน",
+      "specs": {
+        "วัสดุ": "สแตนเลส 18/10",
+        "จำนวน": "24 ชิ้น สำหรับ 6 ที่"
+      },
+      "usage": null,
+      "care": "ล้างด้วยเครื่องล้างจานได้",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ช้อนส้อม"
+      ]
+    },
+    {
+      "id": "p-008",
+      "sku": "KIT-008",
+      "name": "ที่คั้นน้ำผลไม้แบบมือหมุน",
+      "category": "kitchen",
+      "price": 259,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ที่คั้นมะนาวและส้มแบบหมุนด้วยมือ มีโถรับน้ำ 400 มล. และที่กรองเมล็ด",
+      "specs": {
+        "วัสดุ": "พลาสติก PP ปลอด BPA",
+        "ความจุโถ": "400 มล."
+      },
+      "usage": null,
+      "care": "แยกชิ้นล้างได้ทุกชิ้น",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "คั้นน้ำ"
+      ]
+    },
+    {
+      "id": "p-009",
+      "sku": "KIT-009",
+      "name": "ตาชั่งดิจิทัลในครัว 5 กก.",
+      "category": "kitchen",
+      "price": 390,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ตาชั่งหน้าแก้ว ชั่งได้ละเอียด 1 กรัม มีปุ่มหักน้ำหนักภาชนะ (Tare) แสดงหน่วยกรัม ออนซ์ และมิลลิลิตร",
+      "specs": {
+        "ชั่งได้สูงสุด": "5 กก.",
+        "ความละเอียด": "1 กรัม",
+        "แบตเตอรี่": "ถ่าน AAA 2 ก้อน (แถมในกล่อง)"
+      },
+      "usage": "วางบนพื้นเรียบ กดเปิดเครื่องก่อนวางภาชนะ แล้วกด Tare ให้หน้าจอเป็น 0 ก่อนใส่ของ",
+      "care": null,
+      "warranty": {
+        "months": 6,
+        "details": "รับประกันเครื่อง 6 เดือน ไม่รวมถ่าน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ตาชั่ง"
+      ]
+    },
+    {
+      "id": "p-010",
+      "sku": "KIT-010",
+      "name": "ผ้ากันเปื้อนลินิน",
+      "category": "kitchen",
+      "price": 329,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "KIT-010-KH",
+          "name": "สีกากี",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "KIT-010-GR",
+          "name": "สีเขียวใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ผ้ากันเปื้อนผ้าลินินผสมฝ้าย มีกระเป๋าหน้า 2 ช่อง สายคล้องคอปรับความยาวได้ ขนาดเดียวใส่ได้ทุกคน",
+      "specs": {
+        "วัสดุ": "ลินิน 55% ฝ้าย 45%",
+        "ขนาด": "70×85 ซม."
+      },
+      "usage": null,
+      "care": "ซักเครื่องน้ำเย็น ห้ามใช้น้ำยาฟอกขาว",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ผ้ากันเปื้อน"
+      ]
+    },
+    {
+      "id": "p-011",
+      "sku": "KIT-011",
+      "name": "ชุดขวดเครื่องปรุงแก้ว 4 ขวด พร้อมชั้นวาง",
+      "category": "kitchen",
+      "price": 550,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "low_stock",
+      "restock_date": null,
+      "description": "ขวดแก้วฝาสแตนเลส 4 ขวด สำหรับน้ำปลา ซีอิ๊ว น้ำมัน และน้ำส้มสายชู พร้อมชั้นวางไม้",
+      "specs": {
+        "ความจุ": "ขวดละ 250 มล.",
+        "วัสดุ": "แก้ว ฝาสแตนเลส ชั้นวางไม้ยางพารา"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ขวดเครื่องปรุง"
+      ]
+    },
+    {
+      "id": "p-012",
+      "sku": "KIT-012",
+      "name": "ชุดครัวเริ่มต้น (กระทะ 28 ซม. + หม้อ 20 ซม. + เขียง)",
+      "category": "kitchen",
+      "price": 1590,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชุดสุดคุ้มสำหรับครัวใหม่ ประกอบด้วยกระทะเคลือบเซรามิก 28 ซม. หม้อสแตนเลส 20 ซม. และเขียงไม้ยางพารา ถ้าซื้อแยกราคาปกติรวม 1,830 บาท",
+      "specs": {
+        "สินค้าในชุด": "p-001 ขนาด 28 ซม., p-002, p-004"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 6,
+        "details": "กระทะในชุดรับประกันผิวเคลือบ 6 เดือนเหมือนซื้อแยก"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันเฉพาะทั้งชุด ต้องยังไม่ใช้งานทุกชิ้น",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": [
+        "p-001",
+        "p-002",
+        "p-004"
+      ],
+      "tags": [
+        "ชุดสุดคุ้ม",
+        "bundle"
+      ]
+    },
+    {
+      "id": "p-013",
+      "sku": "HOM-001",
+      "name": "ชุดผ้าปูที่นอนคอตตอน 400 เส้นด้าย",
+      "category": "home",
+      "price": null,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "HOM-001-35",
+          "name": "3.5 ฟุต",
+          "price": 990,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-001-50",
+          "name": "5 ฟุต",
+          "price": 1290,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-001-60",
+          "name": "6 ฟุต",
+          "price": 1490,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ผ้าปูที่นอนรัดมุมคอตตอน 100% ทอ 400 เส้นด้าย สีขาวครีม ชุด 3.5 ฟุตมีปลอกหมอน 1 ใบ ชุด 5 และ 6 ฟุตมีปลอกหมอน 2 ใบ ไม่รวมผ้านวม",
+      "specs": {
+        "วัสดุ": "คอตตอน 100%",
+        "ความสูงที่นอนที่ใส่ได้": "ไม่เกิน 12 นิ้ว",
+        "ขนาดปลอกหมอน": "50×75 ซม."
+      },
+      "usage": null,
+      "care": "ซักน้ำอุณหภูมิไม่เกิน 40 °C แยกผ้าสีเข้ม ผ้าอาจหดได้ไม่เกิน 3% หลังซักครั้งแรก",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันถ้ายังไม่แกะถุงซีล",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ผ้าปูที่นอน"
+      ]
+    },
+    {
+      "id": "p-014",
+      "sku": "HOM-002",
+      "name": "หมอนหนุนใยสังเคราะห์ 48×72 ซม.",
+      "category": "home",
+      "price": 690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หมอนใยไมโครไฟเบอร์ นุ่มแน่นระดับกลาง ปลอกหมอนชั้นในถอดไม่ได้ ซักทั้งใบได้",
+      "specs": {
+        "ขนาด": "48×72 ซม.",
+        "ไส้": "ใยไมโครไฟเบอร์ 1,000 กรัม"
+      },
+      "usage": null,
+      "care": "ซักเครื่องโหมดถนอมผ้า ตากให้แห้งสนิทก่อนใช้",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "สินค้าเพื่อสุขอนามัย คืนได้เฉพาะเมื่อยังไม่แกะถุงซีล",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หมอน"
+      ]
+    },
+    {
+      "id": "p-015",
+      "sku": "HOM-003",
+      "name": "ผ้าขนหนูอาบน้ำคอตตอน 70×140 ซม.",
+      "category": "home",
+      "price": 290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "HOM-003-WH",
+          "name": "สีขาว",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-003-GY",
+          "name": "สีเทา",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-003-GR",
+          "name": "สีเขียวใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ผ้าขนหนูคอตตอน 100% น้ำหนัก 500 กรัมต่อตารางเมตร ซับน้ำดี",
+      "specs": {
+        "ขนาด": "70×140 ซม.",
+        "วัสดุ": "คอตตอน 100%"
+      },
+      "usage": null,
+      "care": "ซักครั้งแรกแยกสี ไม่ใช้น้ำยาปรับผ้านุ่มบ่อยเพราะจะซับน้ำน้อยลง",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ผ้าขนหนู"
+      ]
+    },
+    {
+      "id": "p-016",
+      "sku": "HOM-004",
+      "name": "ชั้นวางของเหล็ก 4 ชั้น",
+      "category": "home",
+      "price": 1690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชั้นวางเหล็กพ่นสีดำ 4 ชั้น ประกอบเองได้โดยไม่ต้องใช้สว่าน มีขาปรับระดับ เป็นสินค้าชิ้นใหญ่ส่งด้วยขนส่งแบบธรรมดาเท่านั้น",
+      "specs": {
+        "ขนาด": "60×35×150 ซม.",
+        "รับน้ำหนัก": "ชั้นละ 25 กก.",
+        "น้ำหนักสินค้า": "9 กก.",
+        "การประกอบ": "ประกอบเอง ประมาณ 20 นาที มีคู่มือในกล่อง"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันถ้ายังไม่ประกอบและอยู่ในกล่องเดิม ลูกค้าชำระค่าส่งคืนรวมค่าสินค้าชิ้นใหญ่",
+      "final_sale": false,
+      "bulky": true,
+      "bundle_items": null,
+      "tags": [
+        "ชั้นวาง",
+        "สินค้าชิ้นใหญ่"
+      ]
+    },
+    {
+      "id": "p-017",
+      "sku": "HOM-005",
+      "name": "กล่องผ้าเก็บของพับได้ ชุด 3 ใบ",
+      "category": "home",
+      "price": 399,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กล่องผ้าลินินพับเก็บได้ มีหูจับ 2 ข้าง สีเบจ",
+      "specs": {
+        "ขนาด": "33×33×33 ซม. ต่อใบ",
+        "วัสดุ": "ผ้าลินินผสม โครงกระดาษแข็ง"
+      },
+      "usage": null,
+      "care": "เช็ดทำความสะอาด ห้ามซัก",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กล่องเก็บของ"
+      ]
+    },
+    {
+      "id": "p-018",
+      "sku": "HOM-006",
+      "name": "เทียนหอมกลิ่นใบเตย 200 ก.",
+      "category": "home",
+      "price": 450,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เทียนไขถั่วเหลืองในโถแก้ว กลิ่นใบเตยหอมอ่อน ๆ ไส้ฝ้าย",
+      "specs": {
+        "น้ำหนัก": "200 กรัม",
+        "ระยะเวลาจุด": "ประมาณ 40 ชั่วโมง",
+        "ไข": "ไขถั่วเหลือง"
+      },
+      "usage": "จุดครั้งแรกนานอย่างน้อย 2 ชั่วโมงจนไขละลายทั่วผิวหน้า ตัดไส้ให้เหลือ 5 มม. ก่อนจุดทุกครั้ง",
+      "care": "วางให้ห่างจากผ้าม่านและวัสดุติดไฟ อย่าจุดทิ้งไว้โดยไม่มีคนอยู่",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้เฉพาะเมื่อยังไม่จุดใช้งาน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เทียนหอม"
+      ]
+    },
+    {
+      "id": "p-019",
+      "sku": "HOM-007",
+      "name": "ก้านไม้หอมปรับอากาศ 100 มล.",
+      "category": "home",
+      "price": 390,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "HOM-007-PD",
+          "name": "กลิ่นใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-007-JS",
+          "name": "กลิ่นมะลิ",
+          "price": null,
+          "sale_price": null,
+          "stock": "out_of_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-007-LG",
+          "name": "กลิ่นตะไคร้",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "น้ำหอมปรับอากาศพร้อมก้านไม้ 6 ก้าน กลิ่นอยู่ได้ประมาณ 6–8 สัปดาห์ กลิ่นมะลิหมดและยังไม่มีกำหนดเข้า",
+      "specs": {
+        "ปริมาณ": "100 มล.",
+        "จำนวนก้าน": "6 ก้าน"
+      },
+      "usage": "เสียบก้านไม้ 3 ก้านก่อน ถ้าต้องการกลิ่นแรงขึ้นจึงเพิ่มก้าน กลับด้านก้านสัปดาห์ละครั้ง",
+      "care": "เก็บให้พ้นมือเด็กและสัตว์เลี้ยง ห้ามวางบนเฟอร์นิเจอร์เคลือบเงาโดยตรง",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้เฉพาะเมื่อยังไม่เปิดฝา",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ก้านไม้หอม"
+      ]
+    },
+    {
+      "id": "p-020",
+      "sku": "HOM-008",
+      "name": "ไม้แขวนเสื้อกำมะหยี่ แพ็ก 20 ชิ้น",
+      "category": "home",
+      "price": 359,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ไม้แขวนบางพิเศษ ผิวกำมะหยี่กันเสื้อลื่น ตะขอหมุนได้ 360 องศา",
+      "specs": {
+        "จำนวน": "20 ชิ้น",
+        "ความกว้าง": "45 ซม."
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ไม้แขวนเสื้อ"
+      ]
+    },
+    {
+      "id": "p-021",
+      "sku": "HOM-009",
+      "name": "ถังขยะแบบเหยียบ 20 ลิตร",
+      "category": "home",
+      "price": 690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "preorder",
+      "restock_date": "2026-11-25",
+      "description": "ถังขยะสแตนเลสแบบเหยียบ ฝาปิดนุ่มไม่มีเสียง ถังในถอดล้างได้ สินค้าพรีออเดอร์ คาดว่าส่งได้ตั้งแต่วันที่ 25 พ.ย. 2026",
+      "specs": {
+        "ความจุ": "20 ลิตร",
+        "ขนาด": "สูง 47 ซม. กว้าง 29 ซม."
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ถังขยะ",
+        "พรีออเดอร์"
+      ]
+    },
+    {
+      "id": "p-022",
+      "sku": "HOM-010",
+      "name": "ผ้าม่านกันแสง (1 ผืน)",
+      "category": "home",
+      "price": null,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "HOM-010-160",
+          "name": "กว้าง 140 × สูง 160 ซม.",
+          "price": 590,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "HOM-010-220",
+          "name": "กว้าง 140 × สูง 220 ซม.",
+          "price": 790,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ผ้าม่านทึบแสง กันแสงได้ประมาณ 90% ช่วยลดความร้อน แบบห่วงตาไก่ ใส่ราวขนาดไม่เกิน 3.5 ซม. ขายเป็นผืนเดี่ยว",
+      "specs": {
+        "วัสดุ": "โพลีเอสเตอร์ 3 ชั้น",
+        "สี": "เทาเข้ม",
+        "ห่วง": "ตาไก่ 8 ห่วง"
+      },
+      "usage": null,
+      "care": "ซักเครื่องน้ำเย็นโหมดถนอมผ้า ห้ามอบแห้ง",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ผ้าม่าน"
+      ]
+    },
+    {
+      "id": "p-023",
+      "sku": "HOM-011",
+      "name": "ชุดห้องนอนสบาย (ผ้าปู 5 ฟุต + หมอน 2 ใบ)",
+      "category": "home",
+      "price": 2390,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชุดสุดคุ้ม ผ้าปูที่นอนคอตตอน 400 เส้นด้าย ขนาด 5 ฟุต และหมอนหนุนใยสังเคราะห์ 2 ใบ ถ้าซื้อแยกราคาปกติรวม 2,670 บาท",
+      "specs": {
+        "สินค้าในชุด": "p-013 ขนาด 5 ฟุต 1 ชุด, p-014 จำนวน 2 ใบ"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันเฉพาะทั้งชุด และทุกชิ้นต้องยังไม่แกะถุงซีล",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": [
+        "p-013",
+        "p-014"
+      ],
+      "tags": [
+        "ชุดสุดคุ้ม",
+        "bundle"
+      ]
+    },
+    {
+      "id": "p-024",
+      "sku": "ELE-001",
+      "name": "หม้อทอดไร้น้ำมัน 5 ลิตร",
+      "category": "appliance",
+      "price": 1890,
+      "sale_price": 1590,
+      "sale_start": "2026-10-25",
+      "sale_end": "2026-11-11",
+      "sale_label": "11.11 ช้อปส่งท้ายปี",
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หม้อทอดไร้น้ำมันหน้าจอดิจิทัล 8 เมนูอัตโนมัติ ตะกร้าเคลือบกันติดถอดล้างได้",
+      "specs": {
+        "ความจุ": "5 ลิตร",
+        "กำลังไฟ": "1,500 วัตต์ 220 โวลต์",
+        "อุณหภูมิ": "80–200 °C",
+        "ตั้งเวลา": "สูงสุด 60 นาที"
+      },
+      "usage": "ก่อนใช้ครั้งแรกให้เปิดเปล่าที่ 200 °C 10 นาทีเพื่อไล่กลิ่น อาจมีกลิ่นและควันเล็กน้อยในครั้งแรกเป็นเรื่องปกติ",
+      "care": "ตะกร้าและถาดเข้าเครื่องล้างจานได้ ตัวเครื่องเช็ดด้วยผ้าหมาด ห้ามล้างน้ำ",
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หม้อทอดไร้น้ำมัน"
+      ]
+    },
+    {
+      "id": "p-025",
+      "sku": "ELE-002",
+      "name": "เครื่องปั่นน้ำผลไม้ โถแก้ว 1.5 ลิตร",
+      "category": "appliance",
+      "price": 1290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เครื่องปั่นมอเตอร์ 600 วัตต์ ใบมีด 6 แฉก ปั่นน้ำแข็งได้ มีปุ่มพัลส์",
+      "specs": {
+        "กำลังไฟ": "600 วัตต์ 220 โวลต์",
+        "ความจุโถ": "1.5 ลิตร (แก้ว)",
+        "ความเร็ว": "2 ระดับ และพัลส์"
+      },
+      "usage": "ใส่ของเหลวก่อนของแข็ง ปั่นน้ำแข็งครั้งละไม่เกิน 1 ถ้วย ไม่ปั่นต่อเนื่องเกิน 1 นาที ต้องพักเครื่อง 1 นาทีก่อนปั่นต่อ",
+      "care": "โถและใบมีดล้างด้วยมือ ตัวเครื่องห้ามโดนน้ำ",
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน และมอเตอร์ 24 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เครื่องปั่น"
+      ]
+    },
+    {
+      "id": "p-026",
+      "sku": "ELE-003",
+      "name": "กาต้มน้ำไฟฟ้า 1.7 ลิตร",
+      "category": "appliance",
+      "price": 690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กาต้มน้ำสแตนเลส ตัดไฟอัตโนมัติเมื่อน้ำเดือดและเมื่อไม่มีน้ำ ฐานหมุนได้ 360 องศา",
+      "specs": {
+        "ความจุ": "1.7 ลิตร",
+        "กำลังไฟ": "1,800 วัตต์ 220 โวลต์",
+        "วัสดุด้านใน": "สแตนเลส 304"
+      },
+      "usage": null,
+      "care": "ขจัดคราบหินปูนด้วยน้ำผสมน้ำส้มสายชู 1:1 ต้มแล้วเททิ้งเดือนละครั้ง",
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กาต้มน้ำ"
+      ]
+    },
+    {
+      "id": "p-027",
+      "sku": "ELE-004",
+      "name": "เครื่องชงกาแฟดริปอัตโนมัติ 10 ถ้วย",
+      "category": "appliance",
+      "price": 1590,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "out_of_stock",
+      "restock_date": "2026-11-15",
+      "description": "เครื่องชงกาแฟดริป ใช้กาแฟคั่วบด มีแผ่นอุ่นกาแฟ 40 นาที และกรองถาวรแบบล้างได้ ไม่รองรับกาแฟแคปซูล",
+      "specs": {
+        "ความจุ": "1.25 ลิตร (10 ถ้วย)",
+        "กำลังไฟ": "900 วัตต์ 220 โวลต์"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เครื่องชงกาแฟ"
+      ]
+    },
+    {
+      "id": "p-028",
+      "sku": "ELE-005",
+      "name": "พัดลมตั้งโต๊ะ 12 นิ้ว รุ่นเสียงเบา",
+      "category": "appliance",
+      "price": 1190,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "ELE-005-WH",
+          "name": "สีขาว",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "ELE-005-CR",
+          "name": "สีครีม",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "พัดลมมอเตอร์ DC เสียงเบา 3 ระดับ ส่ายซ้ายขวา ตั้งเวลาปิดได้ถึง 8 ชั่วโมง มีรีโมต",
+      "specs": {
+        "ขนาดใบพัด": "12 นิ้ว",
+        "กำลังไฟ": "25 วัตต์",
+        "รีโมต": "ใช้ถ่าน CR2025 (แถม)"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน และมอเตอร์ 24 เดือน ไม่รวมถ่านรีโมต เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "พัดลม"
+      ]
+    },
+    {
+      "id": "p-029",
+      "sku": "ELE-006",
+      "name": "เครื่องฟอกอากาศ สำหรับห้อง 30 ตร.ม.",
+      "category": "appliance",
+      "price": 3990,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เครื่องฟอกอากาศไส้กรอง HEPA H13 พร้อมคาร์บอน แสดงค่าฝุ่น PM2.5 บนหน้าจอ โหมดนอนหลับเสียงเบา 26 dB",
+      "specs": {
+        "พื้นที่ห้อง": "ไม่เกิน 30 ตร.ม.",
+        "ไส้กรอง": "HEPA H13 + คาร์บอน (สินค้า p-030)",
+        "กำลังไฟ": "35 วัตต์",
+        "เสียง": "26–52 dB"
+      },
+      "usage": "ถอดถุงพลาสติกที่หุ้มไส้กรองออกก่อนใช้ครั้งแรก เปลี่ยนไส้กรองทุก 6–12 เดือน หรือเมื่อไฟเตือนไส้กรองขึ้น",
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน ไม่รวมไส้กรองซึ่งเป็นวัสดุสิ้นเปลือง เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เครื่องฟอกอากาศ",
+        "PM2.5"
+      ]
+    },
+    {
+      "id": "p-030",
+      "sku": "ELE-007",
+      "name": "ไส้กรองเครื่องฟอกอากาศ HEPA H13 (สำหรับ p-029)",
+      "category": "appliance",
+      "price": 790,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ไส้กรองสำรองสำหรับเครื่องฟอกอากาศ p-029 เท่านั้น ใช้กับเครื่องรุ่นอื่นไม่ได้",
+      "specs": {
+        "ใช้กับ": "เครื่องฟอกอากาศ p-029",
+        "อายุการใช้งาน": "6–12 เดือน"
+      },
+      "usage": "หลังเปลี่ยนไส้กรอง กดปุ่มไส้กรองค้าง 3 วินาทีเพื่อรีเซ็ตไฟเตือน",
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "วัสดุสิ้นเปลือง คืนได้เฉพาะเมื่อยังไม่แกะถุงซีล และไม่มีการรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ไส้กรอง",
+        "วัสดุสิ้นเปลือง"
+      ]
+    },
+    {
+      "id": "p-031",
+      "sku": "ELE-008",
+      "name": "เครื่องดูดฝุ่นไร้สาย",
+      "category": "appliance",
+      "price": 2990,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เครื่องดูดฝุ่นด้ามจับไร้สาย แรงดูด 2 ระดับ ถอดเป็นเครื่องดูดฝุ่นมือถือได้ มีหัวดูดซอกและแปรงขนนุ่ม",
+      "specs": {
+        "แบตเตอรี่": "ลิเธียมไอออน 2,500 mAh",
+        "ใช้งานต่อเนื่อง": "30 นาที (โหมดปกติ) / 12 นาที (โหมดแรง)",
+        "เวลาชาร์จ": "4 ชั่วโมง",
+        "ถังเก็บฝุ่น": "0.5 ลิตร"
+      },
+      "usage": null,
+      "care": "เทฝุ่นทุกครั้งหลังใช้ ล้างฟิลเตอร์ทุก 2 สัปดาห์และผึ่งให้แห้ง 24 ชั่วโมงก่อนใส่กลับ",
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน และแบตเตอรี่ 6 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เครื่องดูดฝุ่น"
+      ]
+    },
+    {
+      "id": "p-032",
+      "sku": "ELE-009",
+      "name": "เตารีดไอน้ำ 2,000 วัตต์",
+      "category": "appliance",
+      "price": 990,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เตารีดไอน้ำหน้าเตาเคลือบเซรามิก พ่นไอน้ำแนวตั้งได้ ตัดไฟอัตโนมัติเมื่อวางทิ้งไว้ 8 นาที",
+      "specs": {
+        "กำลังไฟ": "2,000 วัตต์ 220 โวลต์",
+        "แท็งก์น้ำ": "300 มล."
+      },
+      "usage": "ใช้น้ำประปาได้ ถ้าน้ำในบ้านกระด้างให้ผสมน้ำกลั่นอัตรา 1:1 เพื่อลดคราบตะกรัน",
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เตารีด"
+      ]
+    },
+    {
+      "id": "p-033",
+      "sku": "ELE-010",
+      "name": "ไดร์เป่าผม 1,600 วัตต์ ด้ามพับได้",
+      "category": "appliance",
+      "price": 790,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ไดร์เป่าผมระบบไอออน ลมร้อน 2 ระดับ และลมเย็น ด้ามพับได้พกพาสะดวก ใช้ไฟ 220 โวลต์เท่านั้น ไม่รองรับไฟ 110 โวลต์",
+      "specs": {
+        "กำลังไฟ": "1,600 วัตต์ 220 โวลต์",
+        "น้ำหนัก": "420 กรัม"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ไดร์เป่าผม"
+      ]
+    },
+    {
+      "id": "p-034",
+      "sku": "ELE-011",
+      "name": "หม้อหุงข้าวดิจิทัล 1.8 ลิตร",
+      "category": "appliance",
+      "price": 1690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "preorder",
+      "restock_date": "2026-11-18",
+      "description": "หม้อหุงข้าวดิจิทัล 6 โหมด หุงข้าวกล้องและโจ๊กได้ ตั้งเวลาล่วงหน้า 24 ชั่วโมง หม้อในเคลือบกันติด สินค้าพรีออเดอร์ คาดว่าส่งได้ตั้งแต่วันที่ 18 พ.ย. 2026",
+      "specs": {
+        "ความจุ": "1.8 ลิตร (หุงข้าวสารได้ 10 ถ้วยตวง)",
+        "กำลังไฟ": "860 วัตต์ 220 โวลต์"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันตัวเครื่อง 12 เดือน เสียภายใน 7 วันหลังได้รับ เปลี่ยนเครื่องใหม่ หลังจากนั้นซ่อมหรือเปลี่ยนตามเงื่อนไขประกัน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หม้อหุงข้าว",
+        "พรีออเดอร์"
+      ]
+    },
+    {
+      "id": "p-035",
+      "sku": "BEA-001",
+      "name": "เจลล้างหน้าสูตรอ่อนโยน 150 มล.",
+      "category": "beauty",
+      "price": 290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เจลล้างหน้า pH 5.5 ไม่มีน้ำหอม ไม่มีซัลเฟต เหมาะกับผิวบอบบางและผิวผสม",
+      "specs": {
+        "ปริมาณ": "150 มล.",
+        "ส่วนผสมหลัก": "กลีเซอรีน สารสกัดใบบัวบก",
+        "น้ำหอม": "ไม่มี"
+      },
+      "usage": "ใช้เช้าและเย็น ผสมน้ำให้เกิดฟองแล้วนวดเบา ๆ 30 วินาที ล้างออกด้วยน้ำสะอาด",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "36 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 12 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ล้างหน้า",
+        "ไม่มีน้ำหอม"
+      ]
+    },
+    {
+      "id": "p-036",
+      "sku": "BEA-002",
+      "name": "เซรั่มไนอาซินาไมด์ 5% 30 มล.",
+      "category": "beauty",
+      "price": 490,
+      "sale_price": 390,
+      "sale_start": "2026-10-25",
+      "sale_end": "2026-11-11",
+      "sale_label": "11.11 ช้อปส่งท้ายปี",
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เซรั่มเนื้อบางเบา ไนอาซินาไมด์ 5% และซิงก์ PCA 1% ช่วยให้ผิวดูกระจ่างใสและควบคุมความมัน",
+      "specs": {
+        "ปริมาณ": "30 มล.",
+        "ส่วนผสมหลัก": "ไนอาซินาไมด์ 5%, ซิงก์ PCA 1%",
+        "น้ำหอม": "ไม่มี"
+      },
+      "usage": "หยด 2–3 หยดหลังล้างหน้า เช้าและเย็น ช่วงแรกอาจรู้สึกแสบซ่าเล็กน้อย ถ้ามีผื่นแดงหรือคันให้หยุดใช้ หลีกเลี่ยงรอบดวงตา",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "24 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 6 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เซรั่ม",
+        "ไนอาซินาไมด์"
+      ]
+    },
+    {
+      "id": "p-037",
+      "sku": "BEA-003",
+      "name": "ครีมกันแดด SPF50+ PA++++ 50 มล.",
+      "category": "beauty",
+      "price": 450,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กันแดดสำหรับผิวหน้า เนื้อเจลครีม ไม่มีแอลกอฮอล์ ไม่ทิ้งคราบขาว กันน้ำได้ 40 นาที",
+      "specs": {
+        "ปริมาณ": "50 มล.",
+        "ค่าการปกป้อง": "SPF50+ PA++++",
+        "แอลกอฮอล์": "ไม่มี"
+      },
+      "usage": "ทาก่อนออกแดด 15 นาที ปริมาณประมาณ 2 ข้อนิ้ว ทาซ้ำทุก 2 ชั่วโมง และหลังว่ายน้ำหรือเหงื่อออกมาก",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "36 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 12 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กันแดด"
+      ]
+    },
+    {
+      "id": "p-038",
+      "sku": "BEA-004",
+      "name": "มอยส์เจอไรเซอร์เซราไมด์ 50 ก.",
+      "category": "beauty",
+      "price": 520,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ครีมบำรุงเนื้อครีมเข้มข้น เซราไมด์ 3 ชนิด ช่วยเสริมความชุ่มชื้น ไม่มีน้ำหอม",
+      "specs": {
+        "ปริมาณ": "50 กรัม",
+        "ส่วนผสมหลัก": "เซราไมด์ 3 ชนิด ไฮยาลูรอนิกแอซิด",
+        "น้ำหอม": "ไม่มี"
+      },
+      "usage": "ทาหลังเซรั่ม เช้าและเย็น",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "36 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 12 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "มอยส์เจอไรเซอร์"
+      ]
+    },
+    {
+      "id": "p-039",
+      "sku": "BEA-005",
+      "name": "โทนเนอร์น้ำใบเตย 200 มล.",
+      "category": "beauty",
+      "price": 350,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "โทนเนอร์เนื้อน้ำ สารสกัดใบเตยและแพนทีนอล ไม่มีแอลกอฮอล์ มีกลิ่นใบเตยอ่อน ๆ จากสารสกัดธรรมชาติ",
+      "specs": {
+        "ปริมาณ": "200 มล.",
+        "ส่วนผสมหลัก": "สารสกัดใบเตย แพนทีนอล",
+        "แอลกอฮอล์": "ไม่มี"
+      },
+      "usage": "เทใส่สำลีหรือฝ่ามือ ตบเบา ๆ ให้ทั่วหน้าหลังล้างหน้า",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "24 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 6 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "โทนเนอร์"
+      ]
+    },
+    {
+      "id": "p-040",
+      "sku": "BEA-006",
+      "name": "ลิปบาล์มน้ำผึ้ง 4 ก.",
+      "category": "beauty",
+      "price": 159,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "BEA-006-CL",
+          "name": "ไม่มีสี",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BEA-006-PK",
+          "name": "สีชมพูนู้ด",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BEA-006-BR",
+          "name": "สีแดงอิฐ",
+          "price": null,
+          "sale_price": null,
+          "stock": "out_of_stock",
+          "restock_date": "2026-11-10"
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ลิปบาล์มขี้ผึ้งและน้ำผึ้ง ให้ความชุ่มชื้น สีชมพูนู้ดและแดงอิฐให้สีระเรื่อ",
+      "specs": {
+        "ปริมาณ": "4 กรัม",
+        "ส่วนผสมหลัก": "ขี้ผึ้ง น้ำผึ้ง น้ำมันมะพร้าว"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "24 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 12 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ลิปบาล์ม"
+      ]
+    },
+    {
+      "id": "p-041",
+      "sku": "BEA-007",
+      "name": "แชมพูสมุนไพรอัญชัน 400 มล.",
+      "category": "beauty",
+      "price": 260,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "แชมพูสูตรอ่อนโยน สารสกัดอัญชันและมะกรูด ใช้ได้ทุกวัน",
+      "specs": {
+        "ปริมาณ": "400 มล.",
+        "ส่วนผสมหลัก": "สารสกัดดอกอัญชัน ผิวมะกรูด"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "36 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 12 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "แชมพู"
+      ]
+    },
+    {
+      "id": "p-042",
+      "sku": "BEA-008",
+      "name": "ครีมนวดผมสมุนไพรอัญชัน 400 มล.",
+      "category": "beauty",
+      "price": 260,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ครีมนวดผมคู่กับแชมพูอัญชัน ช่วยให้ผมนุ่มลื่น หวีง่าย",
+      "specs": {
+        "ปริมาณ": "400 มล.",
+        "ส่วนผสมหลัก": "สารสกัดดอกอัญชัน น้ำมันมะพร้าว"
+      },
+      "usage": "ชโลมให้ทั่วผมหลังสระ เว้นหนังศีรษะ ทิ้งไว้ 2–3 นาทีแล้วล้างออก",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "36 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 12 เดือนหลังเปิด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สกินแคร์และเครื่องสำอางคืนได้เฉพาะเมื่อยังไม่เปิดซีล ถ้าเปิดใช้แล้วคืนเพราะเปลี่ยนใจหรือแพ้ไม่ได้",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ครีมนวดผม"
+      ]
+    },
+    {
+      "id": "p-043",
+      "sku": "BEA-009",
+      "name": "สบู่ก้อนน้ำนมข้าว 100 ก. แพ็ก 3 ก้อน",
+      "category": "beauty",
+      "price": 199,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "สบู่ก้อนผสมน้ำนมข้าวและน้ำมันรำข้าว สำหรับผิวกาย กลิ่นหอมอ่อน",
+      "specs": {
+        "น้ำหนัก": "100 กรัม × 3 ก้อน",
+        "ส่วนผสมหลัก": "น้ำนมข้าว น้ำมันรำข้าว",
+        "น้ำหอม": "มี (กลิ่นข้าวหอม)"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "36 เดือนนับจากวันผลิต",
+        "after_opening": "ไม่มีกำหนด เก็บให้แห้งหลังใช้",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "คืนได้เฉพาะเมื่อยังไม่แกะห่อ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "สบู่"
+      ]
+    },
+    {
+      "id": "p-044",
+      "sku": "BEA-010",
+      "name": "สำลีแผ่นฝ้าย 100% 150 แผ่น",
+      "category": "beauty",
+      "price": 89,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "สำลีแผ่นฝ้ายแท้ ไม่เป็นขุย ใช้เช็ดโทนเนอร์และเช็ดเครื่องสำอาง",
+      "specs": {
+        "จำนวน": "150 แผ่น",
+        "วัสดุ": "ฝ้าย 100%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันถ้ายังไม่แกะห่อ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "สำลี"
+      ]
+    },
+    {
+      "id": "p-045",
+      "sku": "BEA-011",
+      "name": "ชุดแปรงแต่งหน้า 8 ชิ้น พร้อมกระเป๋า",
+      "category": "beauty",
+      "price": 690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "แปรงขนสังเคราะห์นุ่ม 8 ชิ้น สำหรับรองพื้น แป้ง บลัช อายแชโดว์ และคิ้ว พร้อมกระเป๋าผ้า",
+      "specs": {
+        "จำนวน": "8 ชิ้น",
+        "ขนแปรง": "ขนสังเคราะห์"
+      },
+      "usage": null,
+      "care": "ล้างแปรงด้วยแชมพูอ่อนสัปดาห์ละครั้ง วางแปรงนอนให้แห้ง",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สินค้าเพื่อสุขอนามัย คืนได้เฉพาะเมื่อยังไม่แกะซีลห่อแปรง",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "แปรงแต่งหน้า"
+      ]
+    },
+    {
+      "id": "p-046",
+      "sku": "BEA-012",
+      "name": "เซตผิวสวยเริ่มต้น (เจลล้างหน้า + เซรั่ม + กันแดด)",
+      "category": "beauty",
+      "price": 990,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชุดสุดคุ้ม เจลล้างหน้าสูตรอ่อนโยน เซรั่มไนอาซินาไมด์ 5% และครีมกันแดด SPF50+ ถ้าซื้อแยกราคาปกติรวม 1,230 บาท",
+      "specs": {
+        "สินค้าในชุด": "p-035, p-036, p-037 อย่างละ 1 ชิ้น"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "ตามสินค้าแต่ละชิ้นในชุด",
+        "after_opening": "ตามสินค้าแต่ละชิ้นในชุด",
+        "storage": "เก็บในที่แห้ง อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "คืนได้เฉพาะทั้งชุดและทุกชิ้นยังไม่เปิดซีล",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": [
+        "p-035",
+        "p-036",
+        "p-037"
+      ],
+      "tags": [
+        "ชุดสุดคุ้ม",
+        "bundle"
+      ]
+    },
+    {
+      "id": "p-047",
+      "sku": "FOD-001",
+      "name": "กล้วยอบน้ำผึ้ง 200 ก.",
+      "category": "food",
+      "price": 89,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กล้วยน้ำว้าอบเคลือบน้ำผึ้ง ไม่ใส่สารกันบูด",
+      "specs": {
+        "น้ำหนัก": "200 กรัม"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "6 เดือนนับจากวันผลิต",
+        "after_opening": "ใส่ภาชนะปิดสนิทและทานให้หมดภายใน 7 วัน",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": "ผลิตในโรงงานเดียวกับผลิตภัณฑ์ที่มีถั่วลิสง",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ขนม",
+        "กล้วยอบ"
+      ]
+    },
+    {
+      "id": "p-048",
+      "sku": "FOD-002",
+      "name": "อัลมอนด์อบเกลือ 250 ก.",
+      "category": "food",
+      "price": 229,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "อัลมอนด์เต็มเมล็ดอบเกลือทะเล บรรจุถุงซิปล็อก",
+      "specs": {
+        "น้ำหนัก": "250 กรัม"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "9 เดือนนับจากวันผลิต",
+        "after_opening": "รูดซิปให้สนิทและทานให้หมดภายใน 1 เดือน",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": "มีถั่วอัลมอนด์ (ถั่วเปลือกแข็ง)",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ถั่ว"
+      ]
+    },
+    {
+      "id": "p-049",
+      "sku": "FOD-003",
+      "name": "มะม่วงอบแห้ง 150 ก.",
+      "category": "food",
+      "price": 129,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "มะม่วงน้ำดอกไม้อบแห้ง หวานน้อย",
+      "specs": {
+        "น้ำหนัก": "150 กรัม"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "6 เดือนนับจากวันผลิต",
+        "after_opening": "ทานให้หมดภายใน 7 วัน",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": "มีซัลไฟต์",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ผลไม้อบแห้ง"
+      ]
+    },
+    {
+      "id": "p-050",
+      "sku": "FOD-004",
+      "name": "ข้าวหอมมะลิ 5 กก.",
+      "category": "food",
+      "price": 299,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ข้าวหอมมะลิ 100% ข้าวใหม่ บรรจุถุงสุญญากาศ",
+      "specs": {
+        "น้ำหนัก": "5 กก."
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "12 เดือนนับจากวันบรรจุ",
+        "after_opening": "เก็บในภาชนะปิดสนิท",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ข้าว"
+      ]
+    },
+    {
+      "id": "p-051",
+      "sku": "FOD-005",
+      "name": "ชาเขียวใบเตย ชนิดซอง 20 ซอง",
+      "category": "food",
+      "price": 159,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชาเขียวผสมใบเตยอบแห้ง ไม่มีน้ำตาล",
+      "specs": {
+        "จำนวน": "20 ซอง ซองละ 2 กรัม"
+      },
+      "usage": "แช่ 1 ซองในน้ำร้อน 200 มล. นาน 3 นาที",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "18 เดือนนับจากวันผลิต",
+        "after_opening": "ปิดกล่องให้สนิท",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ชา"
+      ]
+    },
+    {
+      "id": "p-052",
+      "sku": "FOD-006",
+      "name": "กาแฟคั่วบด 250 ก.",
+      "category": "food",
+      "price": 320,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "FOD-006-MD",
+          "name": "คั่วกลาง",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "FOD-006-DK",
+          "name": "คั่วเข้ม",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เมล็ดกาแฟอาราบิกาจากภาคเหนือ บดสำหรับดริปและเครื่องชงกาแฟดริป ถุงมีวาล์วระบายอากาศ",
+      "specs": {
+        "น้ำหนัก": "250 กรัม",
+        "ระดับการบด": "บดกลาง สำหรับดริป"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "12 เดือนนับจากวันคั่ว",
+        "after_opening": "ใช้ภายใน 1 เดือนเพื่อรสชาติที่ดีที่สุด",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กาแฟ"
+      ]
+    },
+    {
+      "id": "p-053",
+      "sku": "FOD-007",
+      "name": "คุกกี้เนยสด กระป๋อง 400 ก.",
+      "category": "food",
+      "price": 359,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "low_stock",
+      "restock_date": null,
+      "description": "คุกกี้เนยสดอบกรอบ 5 แบบในกระป๋องเหล็ก เหมาะเป็นของฝาก",
+      "specs": {
+        "น้ำหนัก": "400 กรัม"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "9 เดือนนับจากวันผลิต",
+        "after_opening": "ปิดฝาให้สนิทและทานให้หมดภายใน 14 วัน",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": "มีนม ข้าวสาลี และไข่",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "คุกกี้",
+        "ของฝาก"
+      ]
+    },
+    {
+      "id": "p-054",
+      "sku": "FOD-008",
+      "name": "ดาร์กช็อกโกแลต 70% 100 ก.",
+      "category": "food",
+      "price": 149,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ช็อกโกแลตดาร์ก 70% จากโกโก้ไทย",
+      "specs": {
+        "น้ำหนัก": "100 กรัม"
+      },
+      "usage": "ช็อกโกแลตที่ละลายแล้วแข็งตัวใหม่อาจมีฝ้าสีขาวบนผิว รับประทานได้ตามปกติ ช่วงเดือนมีนาคม–มิถุนายน ร้านแพ็กพร้อมแผ่นเก็บความเย็น",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "12 เดือนนับจากวันผลิต",
+        "after_opening": "ห่อให้มิดและทานให้หมดภายใน 1 เดือน",
+        "storage": "เก็บที่อุณหภูมิไม่เกิน 25 °C ถ้าเก็บในตู้เย็นให้ใส่ถุงปิดสนิท"
+      },
+      "allergens": "อาจมีนมและถั่วเหลือง",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ช็อกโกแลต"
+      ]
+    },
+    {
+      "id": "p-055",
+      "sku": "FOD-009",
+      "name": "น้ำพริกเผา 200 ก.",
+      "category": "food",
+      "price": 119,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "น้ำพริกเผาสูตรโบราณ เผ็ดน้อย บรรจุขวดแก้ว",
+      "specs": {
+        "น้ำหนัก": "200 กรัม",
+        "ความเผ็ด": "น้อย"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "12 เดือนนับจากวันผลิต",
+        "after_opening": "เก็บในตู้เย็นและใช้ภายใน 1 เดือน",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": "มีกุ้งแห้ง",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "น้ำพริก"
+      ]
+    },
+    {
+      "id": "p-056",
+      "sku": "FOD-010",
+      "name": "เส้นบะหมี่ไข่อบแห้ง 500 ก.",
+      "category": "food",
+      "price": 79,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "บะหมี่ไข่เส้นเล็กอบแห้ง 10 ก้อน",
+      "specs": {
+        "น้ำหนัก": "500 กรัม (10 ก้อน)"
+      },
+      "usage": "ต้มในน้ำเดือด 3 นาที",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "12 เดือนนับจากวันผลิต",
+        "after_opening": "ปิดถุงให้สนิท",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": "มีข้าวสาลีและไข่",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "บะหมี่"
+      ]
+    },
+    {
+      "id": "p-057",
+      "sku": "FOD-011",
+      "name": "น้ำผึ้งดอกลำไย 500 ก.",
+      "category": "food",
+      "price": 290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "น้ำผึ้งแท้จากดอกลำไย ภาคเหนือ บรรจุขวดแก้ว",
+      "specs": {
+        "น้ำหนัก": "500 กรัม"
+      },
+      "usage": "น้ำผึ้งอาจตกผลึกเป็นเกล็ดเมื่ออากาศเย็น เป็นเรื่องปกติของน้ำผึ้งแท้ แช่ขวดในน้ำอุ่นไม่เกิน 40 °C จะกลับมาใสเหมือนเดิม ไม่ควรให้เด็กอายุต่ำกว่า 1 ปีรับประทาน",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "24 เดือนนับจากวันผลิต",
+        "after_opening": "ปิดฝาให้สนิท ไม่ต้องแช่ตู้เย็น",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "น้ำผึ้ง"
+      ]
+    },
+    {
+      "id": "p-058",
+      "sku": "FOD-012",
+      "name": "กล่องขนมของขวัญ (กล้วยอบ + มะม่วงอบ + คุกกี้ + ชาเขียวใบเตย)",
+      "category": "food",
+      "price": 590,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชุดสุดคุ้มในกล่องของขวัญพร้อมริบบิ้น มีกล้วยอบน้ำผึ้ง มะม่วงอบแห้ง คุกกี้เนยสด และชาเขียวใบเตย ถ้าซื้อแยกราคาปกติรวม 736 บาท",
+      "specs": {
+        "สินค้าในชุด": "p-047, p-049, p-053, p-051 อย่างละ 1 ชิ้น"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "ตามสินค้าแต่ละชิ้น ร้านรับประกันว่าทุกชิ้นมีอายุเหลืออย่างน้อย 3 เดือนเมื่อจัดส่ง",
+        "after_opening": "ตามสินค้าแต่ละชิ้น",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": "มีนม ข้าวสาลี ไข่ และซัลไฟต์ ผลิตในโรงงานที่มีถั่วลิสง",
+      "returnable": false,
+      "return_note": "อาหารและขนมคืนเพราะเปลี่ยนใจไม่ได้ ยกเว้นได้รับสินค้าเสียหาย ผิดรายการ หรือวันหมดอายุไม่เป็นไปตามที่ร้านรับประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": [
+        "p-047",
+        "p-049",
+        "p-053",
+        "p-051"
+      ],
+      "tags": [
+        "ชุดสุดคุ้ม",
+        "bundle",
+        "ของขวัญ"
+      ]
+    },
+    {
+      "id": "p-059",
+      "sku": "PET-001",
+      "name": "อาหารแมวเม็ด รสปลาทูน่า",
+      "category": "pet",
+      "price": null,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "PET-001-12",
+          "name": "1.2 กก.",
+          "price": 390,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "PET-001-30",
+          "name": "3 กก.",
+          "price": 850,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "อาหารเม็ดสำหรับแมวโตอายุ 1 ปีขึ้นไป โปรตีน 32% ผสมทอรีน",
+      "specs": {
+        "เหมาะกับ": "แมวอายุ 1 ปีขึ้นไป",
+        "โปรตีน": "ไม่น้อยกว่า 32%"
+      },
+      "usage": "แมวน้ำหนัก 3–4 กก. ให้วันละ 50–60 กรัม แบ่งเป็น 2 มื้อ เปลี่ยนอาหารใหม่ให้ค่อย ๆ ผสมกับอาหารเดิมภายใน 7 วัน และมีน้ำสะอาดให้ตลอด",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "12 เดือนนับจากวันผลิต",
+        "after_opening": "พับปากถุงหรือใส่ภาชนะปิดสนิท ใช้ภายใน 6 สัปดาห์",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "อาหารและขนมสัตว์เลี้ยงคืนได้เฉพาะเมื่อยังไม่เปิดถุง",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "อาหารแมว"
+      ]
+    },
+    {
+      "id": "p-060",
+      "sku": "PET-002",
+      "name": "อาหารสุนัขพันธุ์เล็ก รสไก่ 3 กก.",
+      "category": "pet",
+      "price": 690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "อาหารเม็ดเล็กสำหรับสุนัขพันธุ์เล็กอายุ 1 ปีขึ้นไป",
+      "specs": {
+        "เหมาะกับ": "สุนัขพันธุ์เล็กอายุ 1 ปีขึ้นไป น้ำหนักไม่เกิน 10 กก.",
+        "โปรตีน": "ไม่น้อยกว่า 26%"
+      },
+      "usage": "สุนัขน้ำหนัก 5 กก. ให้วันละ 90–110 กรัม แบ่งเป็น 2 มื้อ",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "12 เดือนนับจากวันผลิต",
+        "after_opening": "ใช้ภายใน 6 สัปดาห์",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "อาหารและขนมสัตว์เลี้ยงคืนได้เฉพาะเมื่อยังไม่เปิดถุง",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "อาหารสุนัข"
+      ]
+    },
+    {
+      "id": "p-061",
+      "sku": "PET-003",
+      "name": "ขนมแมวเลีย ชุด 20 ซอง",
+      "category": "pet",
+      "price": 199,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ขนมแมวเลียรสทูน่าและไก่ ซองละ 15 กรัม",
+      "specs": {
+        "จำนวน": "20 ซอง (รสทูน่า 10 รสไก่ 10)"
+      },
+      "usage": "ให้เป็นขนม วันละไม่เกิน 2 ซองสำหรับแมวโต",
+      "care": null,
+      "warranty": null,
+      "shelf_life": {
+        "unopened": "18 เดือนนับจากวันผลิต",
+        "after_opening": "ซองที่ฉีกแล้วให้หมดภายในวันนั้น",
+        "storage": "เก็บในที่แห้งและเย็น อุณหภูมิไม่เกิน 30 °C หลีกเลี่ยงแสงแดด"
+      },
+      "allergens": null,
+      "returnable": false,
+      "return_note": "อาหารและขนมสัตว์เลี้ยงคืนได้เฉพาะเมื่อยังไม่เปิดถุง",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ขนมแมว"
+      ]
+    },
+    {
+      "id": "p-062",
+      "sku": "PET-004",
+      "name": "ทรายแมวเต้าหู้ 6 ลิตร",
+      "category": "pet",
+      "price": 159,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "low_stock",
+      "restock_date": null,
+      "description": "ทรายแมวจากกากถั่วเหลือง จับตัวเป็นก้อนเร็ว ฝุ่นน้อย กลิ่นชาเขียว",
+      "specs": {
+        "ปริมาตร": "6 ลิตร (ประมาณ 2.5 กก.)"
+      },
+      "usage": "เทให้หนา 5–7 ซม. ตักก้อนออกทุกวัน ทิ้งลงชักโครกได้ครั้งละไม่เกิน 1 ก้อน",
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": false,
+      "return_note": "คืนได้เฉพาะเมื่อยังไม่เปิดถุง",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ทรายแมว"
+      ]
+    },
+    {
+      "id": "p-063",
+      "sku": "PET-005",
+      "name": "ที่นอนสัตว์เลี้ยงทรงโดนัท",
+      "category": "pet",
+      "price": null,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "PET-005-S",
+          "name": "S (เส้นผ่านศูนย์กลาง 50 ซม.)",
+          "price": 590,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "PET-005-M",
+          "name": "M (65 ซม.)",
+          "price": 790,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "PET-005-L",
+          "name": "L (80 ซม.)",
+          "price": 990,
+          "sale_price": null,
+          "stock": "out_of_stock",
+          "restock_date": "2026-11-12"
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ที่นอนขนนุ่มทรงโดนัท ขอบหนุนคอ ปลอกถอดซักได้ ไซซ์ S เหมาะกับแมวและสุนัขไม่เกิน 5 กก. M ไม่เกิน 10 กก. L ไม่เกิน 18 กก.",
+      "specs": {
+        "วัสดุ": "ผ้าขนนุ่มโพลีเอสเตอร์ ใยสังเคราะห์",
+        "ฐาน": "กันลื่น"
+      },
+      "usage": null,
+      "care": "ถอดปลอกซักเครื่องน้ำเย็น ไส้ด้านในห้ามซักเครื่อง",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ที่นอนสัตว์เลี้ยง"
+      ]
+    },
+    {
+      "id": "p-064",
+      "sku": "PET-006",
+      "name": "สายจูงพร้อมสายรัดอก",
+      "category": "pet",
+      "price": 350,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "PET-006-XS",
+          "name": "XS (รอบอก 28–36 ซม.)",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "PET-006-S",
+          "name": "S (รอบอก 35–45 ซม.)",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "PET-006-M",
+          "name": "M (รอบอก 44–56 ซม.)",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "PET-006-L",
+          "name": "L (รอบอก 55–70 ซม.)",
+          "price": null,
+          "sale_price": null,
+          "stock": "low_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "สายรัดอกผ้าตาข่ายระบายอากาศ มีแถบสะท้อนแสง พร้อมสายจูงยาว 1.2 เมตร ใช้ได้กับสุนัขและแมว",
+      "specs": {
+        "วัสดุ": "ผ้าตาข่ายไนลอน หัวล็อกพลาสติก",
+        "ความยาวสายจูง": "1.2 เมตร"
+      },
+      "usage": "วัดรอบอกส่วนที่กว้างที่สุดหลังขาหน้า ถ้าอยู่ระหว่าง 2 ไซซ์ให้เลือกไซซ์ใหญ่",
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "สายจูง"
+      ]
+    },
+    {
+      "id": "p-065",
+      "sku": "PET-007",
+      "name": "ชามอาหารสแตนเลสกันลื่น 2 ใบ",
+      "category": "pet",
+      "price": 249,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชามสแตนเลสพร้อมฐานยางกันลื่น ใบละ 450 มล.",
+      "specs": {
+        "ความจุ": "450 มล. ต่อใบ",
+        "วัสดุ": "สแตนเลส 304 ฐานยางซิลิโคน"
+      },
+      "usage": null,
+      "care": "ถอดฐานยางออกก่อนเข้าเครื่องล้างจาน",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ชามอาหาร"
+      ]
+    },
+    {
+      "id": "p-066",
+      "sku": "PET-008",
+      "name": "ไม้ตกแมวขนนก",
+      "category": "pet",
+      "price": 99,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ไม้ตกแมวก้านยืดหยุ่นยาว 60 ซม. หัวขนนกเปลี่ยนได้ แถมหัวสำรอง 2 หัว",
+      "specs": {
+        "ความยาว": "60 ซม."
+      },
+      "usage": "ควรเล่นกับแมวโดยมีคนดูแล และเก็บหลังเล่นเสร็จ",
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ของเล่นแมว"
+      ]
+    },
+    {
+      "id": "p-067",
+      "sku": "PET-009",
+      "name": "แปรงหวีขนสัตว์ กดดันขนออกได้",
+      "category": "pet",
+      "price": 189,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "แปรงสลิกเกอร์ขนสแตนเลสปลายมน กดปุ่มดันขนที่ติดแปรงออกได้ในครั้งเดียว",
+      "specs": {
+        "ขนาดหัวแปรง": "10×6 ซม."
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "แปรงขน"
+      ]
+    },
+    {
+      "id": "p-068",
+      "sku": "PET-010",
+      "name": "น้ำพุแมว 2 ลิตร",
+      "category": "pet",
+      "price": 890,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "น้ำพุสำหรับแมวและสุนัขเล็ก ปั๊มเสียงเบา ใช้ไฟผ่านสาย USB 5V มีไส้กรอง 1 ชิ้นในกล่อง",
+      "specs": {
+        "ความจุ": "2 ลิตร",
+        "ไฟ": "USB 5V (ไม่มีหัวชาร์จในกล่อง ใช้หัวชาร์จ USB ทั่วไปได้)"
+      },
+      "usage": null,
+      "care": "เปลี่ยนน้ำทุก 2–3 วัน ล้างปั๊มสัปดาห์ละครั้ง เปลี่ยนไส้กรองทุก 2–4 สัปดาห์",
+      "warranty": {
+        "months": 6,
+        "details": "รับประกันปั๊ม 6 เดือน ไม่รวมไส้กรอง"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "น้ำพุแมว"
+      ]
+    },
+    {
+      "id": "p-069",
+      "sku": "PET-011",
+      "name": "เป้ใส่สัตว์เลี้ยง หน้าต่างโปร่งแสง",
+      "category": "pet",
+      "price": 1290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เป้สะพายหลังสำหรับแมวและสุนัขเล็ก มีช่องระบายอากาศรอบด้าน หน้าต่างพลาสติกใส",
+      "specs": {
+        "รับน้ำหนัก": "ไม่เกิน 7 กก.",
+        "ขนาดภายใน": "32×25×42 ซม."
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กระเป๋าสัตว์เลี้ยง"
+      ]
+    },
+    {
+      "id": "p-070",
+      "sku": "ITA-001",
+      "name": "หัวชาร์จ USB-C PD 20W",
+      "category": "it",
+      "price": 390,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หัวชาร์จพอร์ต USB-C 1 พอร์ต จ่ายไฟสูงสุด 20 วัตต์ด้วยมาตรฐาน USB Power Delivery (PD) ชาร์จเร็วได้กับมือถือและแท็บเล็ตที่รองรับ PD ไม่มีสายในกล่อง",
+      "specs": {
+        "กำลังไฟสูงสุด": "20 วัตต์",
+        "พอร์ต": "USB-C 1 พอร์ต",
+        "ไฟเข้า": "100–240 โวลต์",
+        "ขาปลั๊ก": "ขาแบน 2 ขา"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน เสียภายใน 7 วันหลังได้รับเปลี่ยนชิ้นใหม่"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หัวชาร์จ",
+        "USB-C"
+      ]
+    },
+    {
+      "id": "p-071",
+      "sku": "ITA-002",
+      "name": "หัวชาร์จ GaN 65W 2 พอร์ต (USB-C + USB-A)",
+      "category": "it",
+      "price": 990,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หัวชาร์จ GaN ขนาดเล็ก ชาร์จโน้ตบุ๊กที่ชาร์จผ่าน USB-C PD ได้สูงสุด 65 วัตต์ และชาร์จมือถือพร้อมกันได้ 2 เครื่อง",
+      "specs": {
+        "กำลังไฟสูงสุด": "65 วัตต์",
+        "พอร์ต": "USB-C 1 พอร์ต และ USB-A 1 พอร์ต",
+        "ไฟเข้า": "100–240 โวลต์"
+      },
+      "usage": "ชาร์จโน้ตบุ๊กต้องใช้สาย USB-C ที่รองรับ 60 วัตต์ขึ้นไป เช่น p-072",
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน เสียภายใน 7 วันหลังได้รับเปลี่ยนชิ้นใหม่"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หัวชาร์จ",
+        "GaN",
+        "โน้ตบุ๊ก"
+      ]
+    },
+    {
+      "id": "p-072",
+      "sku": "ITA-003",
+      "name": "สายชาร์จ USB-C to USB-C 60W",
+      "category": "it",
+      "price": null,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "ITA-003-1M",
+          "name": "ยาว 1 เมตร",
+          "price": 190,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "ITA-003-2M",
+          "name": "ยาว 2 เมตร",
+          "price": 250,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "สายถัก USB-C ทั้งสองด้าน รองรับการชาร์จสูงสุด 60 วัตต์ ส่งข้อมูลแบบ USB 2.0 ความเร็ว 480 Mbps ไม่รองรับการต่อจอภาพ",
+      "specs": {
+        "กำลังไฟสูงสุด": "60 วัตต์",
+        "ส่งข้อมูล": "USB 2.0 (480 Mbps)",
+        "ต่อจอภาพ": "ไม่รองรับ"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน ไม่รวมสายขาดหรือหักงอจากการใช้งาน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "สายชาร์จ",
+        "USB-C"
+      ]
+    },
+    {
+      "id": "p-073",
+      "sku": "ITA-004",
+      "name": "พาวเวอร์แบงก์ 10,000 mAh ชาร์จเร็ว 20W",
+      "category": "it",
+      "price": 690,
+      "sale_price": 590,
+      "sale_start": "2026-10-25",
+      "sale_end": "2026-11-11",
+      "sale_label": "11.11 ช้อปส่งท้ายปี",
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "พาวเวอร์แบงก์ขนาดพกพา พอร์ต USB-C เข้าและออก 20 วัตต์ (PD) และพอร์ต USB-A 18 วัตต์ แสดงไฟระดับแบตเตอรี่ 4 ดวง",
+      "specs": {
+        "ความจุ": "10,000 mAh (37 Wh)",
+        "พอร์ต": "USB-C เข้า/ออก 20 วัตต์, USB-A ออก 18 วัตต์",
+        "เวลาชาร์จเต็ม": "ประมาณ 3.5 ชั่วโมงด้วยหัวชาร์จ 20 วัตต์",
+        "น้ำหนัก": "210 กรัม"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน เสียภายใน 7 วันหลังได้รับเปลี่ยนชิ้นใหม่"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "พาวเวอร์แบงก์"
+      ]
+    },
+    {
+      "id": "p-074",
+      "sku": "ITA-005",
+      "name": "แท่นชาร์จไร้สาย 15W มาตรฐาน Qi",
+      "category": "it",
+      "price": 590,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "แท่นชาร์จไร้สายมาตรฐาน Qi ชาร์จได้สูงสุด 15 วัตต์ ใช้ได้กับมือถือที่รองรับการชาร์จไร้สายมาตรฐาน Qi มีสาย USB-C ในกล่องแต่ไม่มีหัวชาร์จ",
+      "specs": {
+        "กำลังไฟสูงสุด": "15 วัตต์",
+        "ไฟเข้า": "USB-C ต้องใช้หัวชาร์จ 18 วัตต์ขึ้นไปจึงได้ 15 วัตต์",
+        "ความหนาเคสที่รองรับ": "ไม่เกิน 5 มม. และไม่มีโลหะหรือแม่เหล็ก"
+      },
+      "usage": "วางมือถือให้ตรงกลางแท่น ไฟสีเขียวแปลว่ากำลังชาร์จ ถ้าไฟกะพริบให้ขยับมือถือหรือถอดเคส",
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน เสียภายใน 7 วันหลังได้รับเปลี่ยนชิ้นใหม่"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ชาร์จไร้สาย",
+        "Qi"
+      ]
+    },
+    {
+      "id": "p-075",
+      "sku": "ITA-006",
+      "name": "หูฟังบลูทูธไร้สาย True Wireless",
+      "category": "it",
+      "price": 1290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "ITA-006-BK",
+          "name": "สีดำ",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "ITA-006-WH",
+          "name": "สีขาว",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หูฟังไร้สายบลูทูธ 5.3 ใช้ได้กับมือถือ แท็บเล็ต และคอมพิวเตอร์ที่มีบลูทูธ ไมค์ตัดเสียงรบกวนขณะคุย กันเหงื่อและละอองน้ำระดับ IPX4",
+      "specs": {
+        "บลูทูธ": "5.3",
+        "แบตเตอรี่": "ฟังได้ 6 ชั่วโมง รวมเคสชาร์จ 24 ชั่วโมง",
+        "ชาร์จ": "USB-C",
+        "กันน้ำ": "IPX4 (กันเหงื่อและละอองน้ำ ห้ามแช่น้ำ)"
+      },
+      "usage": "จับคู่ครั้งแรก: เปิดฝาเคสค้างไว้ กดปุ่มหลังเคส 3 วินาทีจนไฟกะพริบสีขาว แล้วเลือกชื่ออุปกรณ์ในเมนูบลูทูธของมือถือ",
+      "care": null,
+      "warranty": {
+        "months": 6,
+        "details": "รับประกัน 6 เดือน เสียภายใน 7 วันหลังได้รับเปลี่ยนชิ้นใหม่"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สินค้าเพื่อสุขอนามัย คืนเพราะเปลี่ยนใจได้เฉพาะเมื่อยังไม่แกะซีลกล่อง ถ้าแกะแล้วเคลมได้เฉพาะสินค้าชำรุดตามประกัน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หูฟัง",
+        "บลูทูธ"
+      ]
+    },
+    {
+      "id": "p-076",
+      "sku": "ITA-007",
+      "name": "เมาส์ไร้สายเสียงเงียบ 2.4GHz และบลูทูธ",
+      "category": "it",
+      "price": 450,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เมาส์ไร้สายเชื่อมต่อได้ 2 แบบ ผ่านตัวรับสัญญาณ USB-A 2.4GHz หรือบลูทูธ คลิกเสียงเงียบ ปรับความไว 3 ระดับ",
+      "specs": {
+        "การเชื่อมต่อ": "2.4GHz (ตัวรับ USB-A เก็บในช่องใต้เมาส์) และบลูทูธ 5.0",
+        "แบตเตอรี่": "ถ่าน AA 1 ก้อน (แถม) ใช้ได้ประมาณ 12 เดือน",
+        "ความไว": "800/1,200/1,600 DPI"
+      },
+      "usage": "คอมพิวเตอร์ที่มีแต่ช่อง USB-C ให้ใช้โหมดบลูทูธ หรือใช้อะแดปเตอร์ USB-C Hub",
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน ไม่รวมถ่าน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เมาส์"
+      ]
+    },
+    {
+      "id": "p-077",
+      "sku": "ITA-008",
+      "name": "คีย์บอร์ดบลูทูธ แป้นพิมพ์ไทย/อังกฤษ",
+      "category": "it",
+      "price": 1190,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "คีย์บอร์ดไร้สายขนาดกะทัดรัด สกรีนแป้นภาษาไทยและอังกฤษ เชื่อมต่อได้ 3 อุปกรณ์และสลับด้วยปุ่ม ชาร์จผ่าน USB-C",
+      "specs": {
+        "การเชื่อมต่อ": "บลูทูธ 5.1 จำได้ 3 อุปกรณ์",
+        "แบตเตอรี่": "ชาร์จได้ ใช้งานประมาณ 3 เดือนต่อการชาร์จ 1 ครั้ง",
+        "แป้นพิมพ์": "ไทย/อังกฤษ 78 ปุ่ม"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "คีย์บอร์ด",
+        "บลูทูธ"
+      ]
+    },
+    {
+      "id": "p-078",
+      "sku": "ITA-009",
+      "name": "อะแดปเตอร์ USB-C Hub 6-in-1",
+      "category": "it",
+      "price": 1290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "discontinued",
+      "restock_date": null,
+      "description": "ฮับ USB-C 6 พอร์ต HDMI 4K 30Hz รุ่นนี้เลิกจำหน่ายแล้ว รุ่นใหม่ที่ใช้แทนคือ p-079 ผู้ที่ซื้อไปแล้วยังได้รับประกันตามปกติ",
+      "specs": {
+        "พอร์ต": "HDMI 4K 30Hz, USB-A 2 พอร์ต, ช่อง SD และ microSD, USB-C PD รับไฟเข้า 100 วัตต์"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน ถ้าเปลี่ยนสินค้าแล้วรุ่นนี้ไม่มี จะได้รุ่นใกล้เคียงแทน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "USB-C Hub",
+        "เลิกจำหน่าย"
+      ]
+    },
+    {
+      "id": "p-079",
+      "sku": "ITA-010",
+      "name": "อะแดปเตอร์ USB-C Hub 7-in-1 (รุ่นใหม่)",
+      "category": "it",
+      "price": 1490,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "preorder",
+      "restock_date": "2026-11-20",
+      "description": "ฮับ USB-C 7 พอร์ต ต่อจอผ่าน HDMI ได้ถึง 4K 60Hz มีช่องสาย LAN สินค้าพรีออเดอร์ คาดว่าส่งได้ตั้งแต่วันที่ 20 พ.ย. 2026",
+      "specs": {
+        "พอร์ต": "HDMI 4K 60Hz, LAN 1Gbps, USB-A 3.0 2 พอร์ต, ช่อง SD และ microSD, USB-C PD รับไฟเข้า 100 วัตต์"
+      },
+      "usage": "การต่อจอผ่าน HDMI ต้องใช้กับโน้ตบุ๊กที่ช่อง USB-C รองรับการส่งภาพ (DisplayPort Alt Mode) ช่อง USB-C ที่ใช้ชาร์จอย่างเดียวจะไม่มีภาพขึ้นจอ",
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกัน 12 เดือน เสียภายใน 7 วันหลังได้รับเปลี่ยนชิ้นใหม่"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "USB-C Hub",
+        "พรีออเดอร์"
+      ]
+    },
+    {
+      "id": "p-080",
+      "sku": "ITA-011",
+      "name": "สายนาฬิกาซิลิโคน ปลดเร็ว",
+      "category": "it",
+      "price": 199,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "ITA-011-20",
+          "name": "กว้าง 20 มม.",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "ITA-011-22",
+          "name": "กว้าง 22 มม.",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "สายนาฬิกาซิลิโคนนิ่ม หมุดแบบปลดเร็ว ใช้กับนาฬิกาที่ช่องใส่สายกว้าง 20 หรือ 22 มม. สีดำ",
+      "specs": {
+        "วัสดุ": "ซิลิโคน",
+        "รอบข้อมือ": "14–21 ซม."
+      },
+      "usage": "วัดความกว้างช่องใส่สายของนาฬิกาก่อนเลือกขนาด สายไม่รองรับนาฬิกาที่ใช้ตัวล็อกสายเฉพาะรุ่น",
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "สายนาฬิกา"
+      ]
+    },
+    {
+      "id": "p-081",
+      "sku": "APP-001",
+      "name": "เสื้อยืดคอกลมคอตตอน 100%",
+      "category": "apparel",
+      "price": 290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-001-WH",
+          "name": "สีขาว ไซซ์ S–2XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-001-BK",
+          "name": "สีดำ ไซซ์ S–2XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-001-GR",
+          "name": "สีเขียวใบเตย ไซซ์ S–XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-001-GR-2XL",
+          "name": "สีเขียวใบเตย ไซซ์ 2XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "out_of_stock",
+          "restock_date": "2026-11-08"
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เสื้อยืดผ้าคอตตอน 100% เนื้อหนา 180 แกรม ทรงตรง ใส่ได้ทั้งชายและหญิง สีเขียวใบเตยไซซ์ 2XL หมดชั่วคราว",
+      "specs": {
+        "ไซซ์ (รอบอก/ความยาว นิ้ว)": "S 36/27, M 38/28, L 40/29, XL 42/30, 2XL 44/31",
+        "วัสดุ": "คอตตอน 100% 180 แกรม"
+      },
+      "usage": null,
+      "care": "ซักน้ำเย็น กลับด้านก่อนซัก ห้ามอบแห้ง ผ้าอาจหดได้ไม่เกิน 3% หลังซักครั้งแรก",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เสื้อยืด"
+      ]
+    },
+    {
+      "id": "p-082",
+      "sku": "APP-002",
+      "name": "เสื้อเชิ้ตลินินแขนยาว",
+      "category": "apparel",
+      "price": 790,
+      "sale_price": 590,
+      "sale_start": "2026-10-25",
+      "sale_end": "2026-11-11",
+      "sale_label": "11.11 ช้อปส่งท้ายปี",
+      "variants": [
+        {
+          "sku": "APP-002-CR",
+          "name": "สีครีม ไซซ์ S–XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-002-BL",
+          "name": "สีฟ้า ไซซ์ S–XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เสื้อเชิ้ตผ้าลินินผสมฝ้าย ทรงโอเวอร์ไซซ์เล็กน้อย กระดุมกะลา",
+      "specs": {
+        "ไซซ์ (รอบอก/ความยาว นิ้ว)": "S 40/28, M 42/29, L 44/30, XL 46/31",
+        "วัสดุ": "ลินิน 60% ฝ้าย 40%"
+      },
+      "usage": null,
+      "care": "ซักมือหรือซักเครื่องโหมดถนอมผ้า รีดด้วยไฟกลางขณะผ้ายังหมาด",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เสื้อเชิ้ต",
+        "ลินิน"
+      ]
+    },
+    {
+      "id": "p-083",
+      "sku": "APP-003",
+      "name": "กางเกงขายาวผ้ายืด เอวยางยืด",
+      "category": "apparel",
+      "price": 590,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-003-S",
+          "name": "S",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-003-M",
+          "name": "M",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-003-L",
+          "name": "L",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-003-XL",
+          "name": "XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กางเกงขายาวผ้ายืดสีดำ เอวยางยืดมีเชือกผูก กระเป๋าข้าง 2 ช่อง",
+      "specs": {
+        "ไซซ์ (รอบเอวยืดได้ นิ้ว)": "S 24–28, M 28–32, L 32–36, XL 36–40",
+        "ความยาว": "38–40 นิ้วตามไซซ์",
+        "วัสดุ": "โพลีเอสเตอร์ 92% สแปนเด็กซ์ 8%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กางเกง"
+      ]
+    },
+    {
+      "id": "p-084",
+      "sku": "APP-004",
+      "name": "ชุดนอนผ้าฝ้าย เสื้อแขนสั้นกางเกงขายาว",
+      "category": "apparel",
+      "price": 690,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-004-M",
+          "name": "M",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-004-L",
+          "name": "L",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-004-XL",
+          "name": "XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชุดนอนผ้าฝ้ายลายทางสีเขียวขาว เนื้อนุ่ม ระบายอากาศดี",
+      "specs": {
+        "ไซซ์ (รอบอก/รอบเอว นิ้ว)": "M 40/26–32, L 44/30–36, XL 48/34–40",
+        "วัสดุ": "ฝ้าย 100%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ชุดนอน"
+      ]
+    },
+    {
+      "id": "p-085",
+      "sku": "APP-005",
+      "name": "ถุงเท้าข้อสั้น แพ็ก 5 คู่",
+      "category": "apparel",
+      "price": 199,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ถุงเท้าข้อสั้นผ้าฝ้ายผสม สีขาว เทา ดำ กรมท่า และเขียว อย่างละคู่ ฟรีไซซ์",
+      "specs": {
+        "ไซซ์": "ฟรีไซซ์ ใส่ได้กับรองเท้าเบอร์ 37–43",
+        "วัสดุ": "ฝ้าย 80% โพลีเอสเตอร์ 17% สแปนเด็กซ์ 3%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": false,
+      "return_note": "สินค้าเพื่อสุขอนามัย คืนได้เฉพาะเมื่อยังไม่แกะแพ็ก",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ถุงเท้า"
+      ]
+    },
+    {
+      "id": "p-086",
+      "sku": "APP-006",
+      "name": "หมวกบักเก็ตผ้าฝ้าย",
+      "category": "apparel",
+      "price": 290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-006-CR",
+          "name": "สีครีม",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-006-BK",
+          "name": "สีดำ",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-006-KH",
+          "name": "สีกากี",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หมวกบักเก็ตผ้าฝ้ายทวิล ปีกกว้าง 6 ซม.",
+      "specs": {
+        "รอบศีรษะ": "56–58 ซม.",
+        "วัสดุ": "ฝ้าย 100%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หมวก"
+      ]
+    },
+    {
+      "id": "p-087",
+      "sku": "APP-007",
+      "name": "เสื้อฮู้ดผ้าฟลีซ",
+      "category": "apparel",
+      "price": 990,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-007-GY",
+          "name": "สีเทา ไซซ์ M–2XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-007-NV",
+          "name": "สีกรมท่า ไซซ์ M–2XL",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "preorder",
+      "restock_date": "2026-11-15",
+      "description": "เสื้อฮู้ดผ้าฟลีซด้านในนุ่ม มีกระเป๋าหน้าท้อง สินค้าพรีออเดอร์ คาดว่าส่งได้ตั้งแต่วันที่ 15 พ.ย. 2026",
+      "specs": {
+        "ไซซ์ (รอบอก/ความยาว นิ้ว)": "M 44/27, L 46/28, XL 48/29, 2XL 50/30",
+        "วัสดุ": "ฝ้าย 60% โพลีเอสเตอร์ 40%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เสื้อฮู้ด",
+        "พรีออเดอร์"
+      ]
+    },
+    {
+      "id": "p-088",
+      "sku": "APP-008",
+      "name": "เดรสลินินแขนกุด",
+      "category": "apparel",
+      "price": 490,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-008-CR",
+          "name": "สีครีม ไซซ์ S–L",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-008-GR",
+          "name": "สีเขียวใบเตย ไซซ์ S–L",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เดรสยาวผ้าลินินแขนกุด มีกระเป๋าข้าง สินค้าลดล้างสต็อก (Final Sale) จากราคาเดิม 890 บาท งดคืนและงดเปลี่ยนไซซ์",
+      "specs": {
+        "ไซซ์ (รอบอก/ความยาว นิ้ว)": "S 34/46, M 36/47, L 38/48",
+        "วัสดุ": "ลินิน 100%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": false,
+      "return_note": "Final Sale งดคืนและงดเปลี่ยนทุกกรณี ยกเว้นได้รับสินค้าชำรุดหรือผิดรายการ",
+      "final_sale": true,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เดรส",
+        "Final Sale"
+      ]
+    },
+    {
+      "id": "p-089",
+      "sku": "APP-009",
+      "name": "ผ้าพันคอผ้าฝ้าย",
+      "category": "apparel",
+      "price": 350,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-009-GR",
+          "name": "สีเขียวใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-009-GY",
+          "name": "สีเทา",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-009-RD",
+          "name": "สีแดงอิฐ",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ผ้าพันคอผ้าฝ้ายเนื้อบาง ขนาด 70×180 ซม.",
+      "specs": {
+        "ขนาด": "70×180 ซม.",
+        "วัสดุ": "ฝ้าย 100%"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ผ้าพันคอ"
+      ]
+    },
+    {
+      "id": "p-090",
+      "sku": "APP-010",
+      "name": "เสื้อกันฝนแบบพกพา",
+      "category": "apparel",
+      "price": 250,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เสื้อกันฝนแบบปอนโชพับเก็บในซองได้ สีเขียวใส ฟรีไซซ์ สำหรับส่วนสูง 150–185 ซม.",
+      "specs": {
+        "ไซซ์": "ฟรีไซซ์ ส่วนสูง 150–185 ซม.",
+        "วัสดุ": "EVA"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เสื้อกันฝน"
+      ]
+    },
+    {
+      "id": "p-091",
+      "sku": "APP-011",
+      "name": "เสื้อยืดเด็กคอตตอน",
+      "category": "apparel",
+      "price": 220,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "APP-011-2–3 ปี",
+          "name": "2–3 ปี",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-011-4–5 ปี",
+          "name": "4–5 ปี",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-011-6–7 ปี",
+          "name": "6–7 ปี",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "APP-011-8–9 ปี",
+          "name": "8–9 ปี",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เสื้อยืดเด็กผ้าคอตตอน 100% สีขาวสกรีนลายใบเตย",
+      "specs": {
+        "ไซซ์ (รอบอก/ความยาว นิ้ว)": "2–3 ปี 24/16, 4–5 ปี 26/18, 6–7 ปี 28/20, 8–9 ปี 30/22"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนหรือเปลี่ยนไซซ์ได้ภายใน 7 วัน ป้ายต้องอยู่ครบและยังไม่ผ่านการซักหรือสวมใส่",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เสื้อเด็ก"
+      ]
+    },
+    {
+      "id": "p-092",
+      "sku": "BAG-001",
+      "name": "กระเป๋าผ้าแคนวาส (โท้ต)",
+      "category": "bags",
+      "price": 390,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "BAG-001-CR",
+          "name": "สีครีม",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BAG-001-BK",
+          "name": "สีดำ",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BAG-001-GR",
+          "name": "สีเขียวใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กระเป๋าโท้ตผ้าแคนวาสหนา 16 ออนซ์ มีช่องซิปด้านใน สั่งสกรีนโลโก้ได้เมื่อสั่งตั้งแต่ 50 ใบ",
+      "specs": {
+        "ขนาด": "38×40×12 ซม.",
+        "รับน้ำหนัก": "ไม่เกิน 10 กก.",
+        "วัสดุ": "ผ้าแคนวาสฝ้าย 16 ออนซ์"
+      },
+      "usage": null,
+      "care": "ซักมือน้ำเย็น ผ้าอาจหดเล็กน้อย",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กระเป๋าผ้า",
+        "สกรีนโลโก้"
+      ]
+    },
+    {
+      "id": "p-093",
+      "sku": "BAG-002",
+      "name": "เป้สะพายหลังกันน้ำ ใส่โน้ตบุ๊ก 15.6 นิ้ว",
+      "category": "bags",
+      "price": 1290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "BAG-002-BK",
+          "name": "สีดำ",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BAG-002-GY",
+          "name": "สีเทา",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "เป้ผ้าโพลีเอสเตอร์เคลือบกันน้ำ (กันฝนปรอย ไม่ใช่กันน้ำ 100%) ช่องโน้ตบุ๊กบุฟองน้ำใส่ได้ถึง 15.6 นิ้ว มีช่องเสียบสายชาร์จด้านข้าง",
+      "specs": {
+        "ขนาด": "30×14×45 ซม.",
+        "ความจุ": "20 ลิตร",
+        "ช่องโน้ตบุ๊ก": "ไม่เกิน 15.6 นิ้ว"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 6,
+        "details": "รับประกันซิปและสายสะพาย 6 เดือน จากการใช้งานปกติ"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "เป้",
+        "โน้ตบุ๊ก"
+      ]
+    },
+    {
+      "id": "p-094",
+      "sku": "BAG-003",
+      "name": "กระเป๋าเดินทาง 24 นิ้ว",
+      "category": "bags",
+      "price": 2890,
+      "sale_price": 2490,
+      "sale_start": "2026-10-25",
+      "sale_end": "2026-11-11",
+      "sale_label": "11.11 ช้อปส่งท้ายปี",
+      "variants": [
+        {
+          "sku": "BAG-003-GR",
+          "name": "สีเขียวใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BAG-003-GY",
+          "name": "สีเทา",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กระเป๋าเดินทางโครงแข็งวัสดุ PC ล้อคู่ 4 ล้อหมุน 360 องศา กุญแจรหัส 3 หลัก ขยายความจุได้ เป็นสินค้าชิ้นใหญ่ส่งด้วยขนส่งแบบธรรมดาเท่านั้น",
+      "specs": {
+        "ขนาด": "45×27×67 ซม. (ขยายได้อีก 5 ซม.)",
+        "น้ำหนักกระเป๋า": "3.8 กก.",
+        "วัสดุ": "โพลีคาร์บอเนต (PC)"
+      },
+      "usage": "ตั้งรหัสกุญแจครั้งแรก: รหัสจากโรงงานคือ 000 กดปุ่มตั้งรหัสข้างกุญแจค้างไว้ หมุนเป็นรหัสใหม่ แล้วปล่อยปุ่ม",
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "รับประกันล้อ คันชัก และซิป 12 เดือน จากการใช้งานปกติ ไม่รวมรอยขีดข่วนและความเสียหายจากการขนส่งของสายการบิน"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันถ้ายังไม่ใช้งานและพลาสติกหุ้มยังอยู่ ลูกค้าชำระค่าส่งคืนรวมค่าสินค้าชิ้นใหญ่",
+      "final_sale": false,
+      "bulky": true,
+      "bundle_items": null,
+      "tags": [
+        "กระเป๋าเดินทาง",
+        "สินค้าชิ้นใหญ่"
+      ]
+    },
+    {
+      "id": "p-095",
+      "sku": "BAG-004",
+      "name": "กระเป๋าสตางค์หนังแท้ใบสั้น",
+      "category": "bags",
+      "price": 890,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "BAG-004-BR",
+          "name": "สีน้ำตาล",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BAG-004-BK",
+          "name": "สีดำ",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กระเป๋าสตางค์หนังวัวแท้ 8 ช่องบัตร ช่องใส่เหรียญมีซิป สั่งปั๊มชื่อย่อได้ไม่เกิน 3 ตัวอักษรภาษาอังกฤษ เพิ่ม 100 บาท",
+      "specs": {
+        "ขนาด": "11×9.5×2 ซม.",
+        "วัสดุ": "หนังวัวแท้"
+      },
+      "usage": null,
+      "care": "เช็ดด้วยผ้าแห้ง หลีกเลี่ยงน้ำ หนังแท้อาจมีริ้วรอยตามธรรมชาติซึ่งไม่ถือเป็นตำหนิ",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันถ้ายังไม่ใช้งาน ยกเว้นสินค้าที่ปั๊มชื่อแล้วงดคืน",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กระเป๋าสตางค์",
+        "ปั๊มชื่อ"
+      ]
+    },
+    {
+      "id": "p-096",
+      "sku": "BAG-005",
+      "name": "กระเป๋าคาดอก",
+      "category": "bags",
+      "price": 590,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "กระเป๋าคาดอกผ้าไนลอนกันละอองน้ำ สายปรับได้ ใส่มือถือจอ 6.7 นิ้วได้ สีดำ",
+      "specs": {
+        "ขนาด": "30×17×7 ซม.",
+        "วัสดุ": "ไนลอน"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "กระเป๋าคาดอก"
+      ]
+    },
+    {
+      "id": "p-097",
+      "sku": "BAG-006",
+      "name": "ซองใส่โน้ตบุ๊ก บุฟองน้ำ",
+      "category": "bags",
+      "price": null,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "BAG-006-13",
+          "name": "13 นิ้ว (ขนาดภายใน 33×24 ซม.)",
+          "price": 450,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BAG-006-14",
+          "name": "14 นิ้ว (ขนาดภายใน 35×25 ซม.)",
+          "price": 490,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ซองใส่โน้ตบุ๊กผ้าสักหลาดบุฟองน้ำกันกระแทก ซิปรอบด้าน สีเทา",
+      "specs": {
+        "วัสดุ": "สักหลาด บุฟองน้ำ 5 มม."
+      },
+      "usage": "เทียบขนาดตัวเครื่องโน้ตบุ๊กกับขนาดภายในของซอง ไม่ใช่ขนาดหน้าจอ",
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "ซองโน้ตบุ๊ก"
+      ]
+    },
+    {
+      "id": "p-098",
+      "sku": "BAG-007",
+      "name": "ถุงจัดระเบียบกระเป๋าเดินทาง ชุด 6 ใบ",
+      "category": "bags",
+      "price": 390,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ถุงผ้าตาข่ายจัดระเบียบเสื้อผ้า 3 ขนาด ถุงรองเท้า ถุงชุดชั้นใน และถุงเครื่องสำอาง",
+      "specs": {
+        "จำนวน": "6 ใบ",
+        "วัสดุ": "โพลีเอสเตอร์"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันหลังได้รับสินค้า ถ้ายังไม่ได้ใช้และอยู่ในบรรจุภัณฑ์เดิมครบ",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "จัดระเบียบ"
+      ]
+    },
+    {
+      "id": "p-099",
+      "sku": "BAG-008",
+      "name": "หมอนรองคอเมมโมรีโฟม",
+      "category": "bags",
+      "price": 490,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "หมอนรองคอเมมโมรีโฟมทรงตัว U ปลอกผ้าถอดซักได้ พร้อมถุงเก็บ",
+      "specs": {
+        "วัสดุ": "เมมโมรีโฟม ปลอกผ้าโพลีเอสเตอร์"
+      },
+      "usage": null,
+      "care": "ถอดปลอกซักได้ ตัวโฟมห้ามซัก",
+      "warranty": null,
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "สินค้าเพื่อสุขอนามัย คืนได้เฉพาะเมื่อยังไม่แกะถุงซีล",
+      "final_sale": false,
+      "bulky": false,
+      "bundle_items": null,
+      "tags": [
+        "หมอนรองคอ"
+      ]
+    },
+    {
+      "id": "p-100",
+      "sku": "BAG-009",
+      "name": "ชุดพร้อมเที่ยว (กระเป๋าเดินทาง 24 นิ้ว + ถุงจัดระเบียบ + หมอนรองคอ)",
+      "category": "bags",
+      "price": 3290,
+      "sale_price": null,
+      "sale_start": null,
+      "sale_end": null,
+      "sale_label": null,
+      "variants": [
+        {
+          "sku": "BAG-009-GR",
+          "name": "กระเป๋าสีเขียวใบเตย",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        },
+        {
+          "sku": "BAG-009-GY",
+          "name": "กระเป๋าสีเทา",
+          "price": null,
+          "sale_price": null,
+          "stock": "in_stock",
+          "restock_date": null
+        }
+      ],
+      "stock": "in_stock",
+      "restock_date": null,
+      "description": "ชุดสุดคุ้ม กระเป๋าเดินทาง 24 นิ้ว ถุงจัดระเบียบชุด 6 ใบ และหมอนรองคอเมมโมรีโฟม ถ้าซื้อแยกราคาปกติรวม 3,770 บาท เป็นสินค้าชิ้นใหญ่",
+      "specs": {
+        "สินค้าในชุด": "p-094, p-098, p-099 อย่างละ 1 ชิ้น"
+      },
+      "usage": null,
+      "care": null,
+      "warranty": {
+        "months": 12,
+        "details": "กระเป๋าเดินทางในชุดรับประกันล้อ คันชัก และซิป 12 เดือนเหมือนซื้อแยก"
+      },
+      "shelf_life": null,
+      "allergens": null,
+      "returnable": true,
+      "return_note": "คืนได้ภายใน 7 วันเฉพาะทั้งชุด กระเป๋าต้องยังไม่ใช้งาน และหมอนรองคอต้องยังไม่แกะถุงซีล",
+      "final_sale": false,
+      "bulky": true,
+      "bundle_items": [
+        "p-094",
+        "p-098",
+        "p-099"
+      ],
+      "tags": [
+        "ชุดสุดคุ้ม",
+        "bundle",
+        "สินค้าชิ้นใหญ่"
+      ]
+    }
+  ]
+}
